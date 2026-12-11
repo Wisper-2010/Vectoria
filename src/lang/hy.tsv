@@ -1,0 +1,397 @@
+   PAUSED	   ԴԱԴԱՐ
+ is not smaller.	 ավելի փոքր չէ։
+ won't move the body: static friction μmg = 	 մարմինը չի շարժի. դադարի շփումը μmg = 
+ — static friction holds it on the slope.	 — դադարի շփումը պահում է այն թեքության վրա։
+(Earth)	(Երկիր)
+(Jupiter)	(Յուպիտեր)
+(Mars)	(Մարս)
+(Moon)	(Լուսին)
+(Newton's 2nd law)	(Նյուտոնի 2-րդ օրենք)
+(for display)	(ցուցադրման համար)
+(given)	(ըստ պայմանի)
+(into heat and deformation)	(ջերմության և դեֆորմացիայի)
+(mass cancels)	(զանգվածը կրճատվում է)
++ Body	+ Մարմին
+- - formulas	- - բանաձևեր
+1 % low	վատագույն 1 %
+A body breaks when contact force / cross-section > σ. The hand can't pull harder than its limit.	Մարմինը կոտրվում է, երբ հպման ուժ / հատույթ > σ։ Ձեռքը չի քաշում իր սահմանից ուժեղ։
+A body's acceleration is proportional to the net force and inversely proportional to its mass.	Մարմնի արագացումը ուղիղ համեմատական է համազոր ուժին և հակադարձ համեմատական՝ զանգվածին։
+A classical mechanics sandbox	Դասական մեխանիկայի ավազատուփ
+A fall needs h > 0 and g > 0.	Անկման համար պետք է h > 0 և g > 0։
+A number is needed here (not negative for mass, time…).	Այստեղ թիվ է պետք (զանգվածի, ժամանակի համար՝ ոչ բացասական)։
+A sliding body decelerates at μg and travels v₀² / (2μg). Try the "Ice" planet — μ = 0.05.	Սահող մարմինը դանդաղում է μg արագացմամբ և անցնում v₀² / (2μg) ճանապարհ։ Փորձիր «Սառույց» մոլորակը՝ μ = 0.05։
+A slope longer than 200 m is too big for a scene.	200 մ-ից երկար թեքությունը չափազանց մեծ է տեսարանի համար։
+A throw needs an initial speed.	Նետման համար պետք է սկզբնական արագություն։
+A thrown body follows a parabola: constant horizontal speed, with g acting vertically.	Նետված մարմինը շարժվում է պարաբոլով. հորիզոնական արագությունը հաստատուն է, ուղղահայաց ազդում է g-ն։
+AI for problems	ԱԲ խնդիրների համար
+Acceleration under a force	Արագացում ուժի ազդեցությամբ
+Along the slope: m·a = m·g·sin α − Ff,   across: N = m·g·cos α	Թեքության երկայնքով՝ m·a = m·g·sin α − Ff,   ուղղահայաց՝ N = m·g·cos α
+Answer	Պատասխան
+Anti-aliasing	Եզրերի հարթեցում
+Back	Հետ
+Ball	Գունդ
+Bodies	Մարմիններ
+Body	Մարմին
+Braking by friction	Արգելակում շփմամբ
+Broke at	Կոտրվեց՝
+By formulas	Բանաձևերով
+Calc	Հաշվարկ
+Calculator	Հաշվիչ
+Camera	Տեսախցիկ
+Check by simulation	Ստուգում սիմուլյացիայով
+Chunk	Տեղամաս
+Clear	Մաքրել
+Click the world to capture the mouse and fly: WASD, Space up, Ctrl down, wheel changes flying speed.	Սեղմիր աշխարհի վրա՝ մկնիկը կգրավվի, և կարող ես թռչել՝ WASD, Space՝ վերև, Ctrl՝ ներքև, անիվը՝ թռիչքի արագություն։
+Conservation of momentum:	Իմպուլսի պահպանում՝
+Continue	Շարունակել
+Controls	Կառավարում
+Copy	Պատճենել
+Create	Ստեղծել
+Cube	Խորանարդ
+Delete body	Ջնջել մարմինը
+Earth	Երկիր
+Earth defaults	Ինչպես Երկրի վրա
+Earth g, but ice: μ = 0.05	Երկրի g, բայց սառույց՝ μ = 0.05
+Elastic collision	Առաձգական բախում
+Elastic impact — kinetic energy is conserved too:	Առաձգական հարված — պահպանվում է նաև կինետիկ էներգիան՝
+Energy	Էներգիա
+Energy lost:	Էներգիայի կորուստ՝
+Esc — back	Esc — հետ
+F load	F բեռնվածք
+Facing	Հայացք
+Fall time grows as 1/√g: on the Moon a body falls 2.5× longer. Pick a planet in the "World" panel.	Անկման ժամանակն աճում է որպես 1/√g. Լուսնի վրա մարմինն ընկնում է 2.5 անգամ երկար։ Մոլորակն ընտրիր «Աշխարհ» վահանակում։
+Fill in what you know — the rest is computed instantly.	Լրացրու այն, ինչ գիտես՝ մնացածը կհաշվվի անմիջապես։
+Find:	Գտնել՝
+Flight speed	Թռիչքի արագություն
+Force 	Ուժը՝ 
+Force → acceleration	Ուժ → արագացում
+Forces	Ուժեր
+Found	Գտա՝
+Fracture	Կոտրվածք
+Free fall	Ազատ անկում
+Friction	Շփման ուժ
+Fullscreen	Լիաէկրան
+Give the body a velocity in any direction. To throw a new one, hold R.	Մարմնին տուր ցանկացած ուղղությամբ արագություն։ Նորը նետելու համար պահիր R։
+Given:	Տրված է՝
+Glow (bloom)	Փայլ (bloom)
+Goes back to 1 s before the break and pauses.	Վերադառնում է կոտրվելուց 1 վ առաջ և դադար տալիս։
+Graph	Գրաֆիկ
+Graph rewind	Գրաֆիկի հետ տալը
+Graphics	Պատկեր
+Graphs	Գրաֆիկներ
+Help	Օգնություն
+Horizontal throw	Հորիզոնական նետում
+Ice	Սառույց
+In a fall potential energy mgh turns into kinetic energy mv²/2, and their sum E is conserved.	Անկման ժամանակ mgh պոտենցիալ էներգիան փոխակերպվում է mv²/2 կինետիկի, իսկ դրանց գումարը՝ E, պահպանվում է։
+In a problem only the relevant quantities are shown.	Խնդրում ցուցադրվում են միայն անհրաժեշտ մեծությունները։
+In zero g nothing slides down a slope — g > 0 is needed.	Անկշռության մեջ ոչինչ չի սահում թեքությունից — պետք է g > 0։
+In zero g the body won't fall — g > 0 is needed.	Անկշռության մեջ մարմինը չի ընկնի — պետք է g > 0։
+Inclined plane	Թեք հարթություն
+Inelastic collision	Ոչ առաձգական բախում
+Inelastic impact — the bodies move together afterwards:	Ոչ առաձգական հարված — հետո մարմինները շարժվում են միասին՝
+Initial conditions	Սկզբնական պայմաններ
+Interface	Ինտերֆեյս
+Invert mouse Y	Շրջել մկնիկի Y առանցքը
+Jupiter	Յուպիտեր
+KE rot	KE պտտ.
+LMB / E	Ձախ կոճակ / E
+Language	Լեզու
+Launch	Արձակել
+Learn	Ուսուցում
+Less for a ball: it rolls. RMB places a cube on the slope, Backspace clears all.	Գնդի համար ավելի քիչ է՝ այն գլորվում է։ Աջ կոճակը խորանարդ է դնում թեքության վրա, Backspace-ը մաքրում է ամեն ինչ։
+Lessons from the Vectoria channel will appear here.	Այստեղ կհայտնվեն Vectoria ալիքի դասերը։
+Looking at	Նշանառություն
+Main menu  [Esc]	Գլխավոր ցանկ  [Esc]
+Mars	Մարս
+Material	Նյութ
+Moon	Լուսին
+Newton's second law	Նյուտոնի երկրորդ օրենքը
+No body selected (click / E)	Մարմին ընտրված չէ (սեղմում / E)
+No connection to YouTube — showing the saved list.	YouTube-ի հետ կապ չկա — ցուցադրվում է պահպանված ցանկը։
+Off: time jumps straight to the mouse.	Անջատված է՝ ժամանակն անմիջապես անցնում է մկնիկի տակ։
+Ollama (local)	Ollama (տեղային)
+One more value is needed to find the rest.	Մնացածը գտնելու համար պետք է ևս մեկ մեծություն։
+Open the channel on YouTube	Բացել ալիքը YouTube-ում
+Original body	Սկզբնական մարմին
+Other planets	Այլ մոլորակներ
+Parsed by	Պայմանը կարդաց՝
+Parsed by rules.	Կարդացվեց կանոններով։
+Pause / resume  [P]	Դադար / շարունակել  [P]
+Paused	Դադար
+Physics step	Ֆիզիկայի քայլ
+Place plane	Տեղադրել հարթությունը
+Planet	Մոլորակ
+Problem	Խնդիր
+Problem text with numbers and units…	Խնդրի տեքստը՝ անգլերեն կամ ռուսերեն, թվերով և միավորներով…
+Projectile at an angle	Նետում հորիզոնի նկատմամբ անկյան տակ
+Projectile motion	Անկյան տակ նետում
+Properties and graphs before it broke.	Հատկությունները և գրաֆիկները մինչև կոտրվելը։
+Quit	Ելք
+RMB	Աջ կոճակ
+Read as	Հասկացվեց որպես
+Reading graphs	Ինչպես կարդալ գրաֆիկները
+Refresh	Թարմացնել
+Reset to defaults	Վերականգնել լռելյայնը
+Rewinding time	Ժամանակի հետ տալը
+Sandbox	Ավազատուփ
+Selection	Ընտրություն
+Settings	Կարգավորումներ
+Shadows	Ստվերներ
+Show in 3D	Ցույց տալ 3D-ում
+Smooth rewind	Սահուն հետ տալ
+Solution	Լուծում
+Solve a problem	Լուծել խնդիր
+Solve and show	Լուծել և ցույց տալ
+Strength	Ամրություն
+The body won't slide: tan α = 	Մարմինը չի սահի՝ tan α = 
+The first body won't catch up with the second — no impact.	Առաջին մարմինը չի հասնի երկրորդին — հարված չի լինի։
+The laws are the same, only g changes: 1.62 m/s² on the Moon, 3.71 on Mars, 24.79 on Jupiter.	Օրենքները նույնն են, փոխվում է միայն g-ն՝ Լուսնի վրա 1.62 m/s², Մարսի վրա 3.71, Յուպիտերի վրա 24.79։
+The slope angle must be between 1° and 80°.	Թեքության անկյունը պետք է լինի 1°-ից 80°։
+The speed of at least one body before the impact is needed.	Պետք է գոնե մեկ մարմնի արագությունը հարվածից առաջ։
+The values contradict each other	Արժեքները հակասում են իրար
+The world is infinite: areas are built around the camera as you fly.	Աշխարհն անվերջ է. տեղամասերը կառուցվում են տեսախցիկի շուրջ՝ թռչելիս։
+Thrown from the ground — the angle must be above 0°.	Նետված է գետնից — անկյունը պետք է մեծ լինի 0°-ից։
+Time	Ժամանակ
+Time glides after the mouse while you drag a graph.	Գրաֆիկը քաշելիս ժամանակը սահուն հետևում է մկնիկին։
+Time must be positive.	Ժամանակը պետք է լինի դրական։
+Time speed	Ժամանակի արագություն
+Top view: up is away from the camera, right is right. Drag the arrow.	Տեսք վերևից՝ վերևը տեսախցիկից հեռու է, աջը՝ աջ։ Քաշիր սլաքը։
+Trail	Հետագիծ
+Trampoline	Բատուտ
+Try it	Փորձել
+Velocity vectors	Արագության վեկտորներ
+Vertical sync	Ուղղահայաց սինխրոնացում
+Video lessons	Վիդեոդասեր
+View	Տեսք
+Without friction (μ = 0) or gravity the body won't stop.	Առանց շփման (μ = 0) կամ ծանրության մարմինը չի կանգնի։
+World	Աշխարհ
+Your own problem	Քո սեփական խնդիրը
+Zero g	Անկշռություն
+\ndrag to rewind	\nքաշիր՝ հետ տալու համար
+\nrelease to go here	\nբաց թող՝ այստեղ գալու համար
+acceleration	արագացում
+age	տարիք
+aim; release to launch	նշան բռնել. բաց թողնել՝ արձակել
+air resistance neglected	օդի դիմադրությունն անտեսվում է
+angle between F and s	F-ի և s-ի միջև անկյուն
+angle to horizon	անկյունը հորիզոնի հետ
+angular speed	անկյունային արագություն
+applied force	կիրառված ուժ
+area under v(t)	v(t)-ի տակի մակերես
+at	պահը՝
+average speed	միջին արագություն
+away	ինձնից հեռու
+azimuth	ազիմուտ
+ball	գնդակ
+base	հիմք
+before and after the impact	հարվածից առաջ և հետո
+bodies break	մարմինները կոտրվում են
+body	մարմին
+body slides	մարմինը սահում է
+body stays (static friction)	մարմինը մնում է (դադարի շփում)
+body under crosshair	մարմինը նշանոցի տակ
+braking	արգելակում
+camera follows body	տեսախցիկը հետևում է մարմնին
+capture mouse	գրավել մկնիկը
+car	ավտոմեքենա
+centripetal acceleration	կենտրոնաձիգ արագացում
+centripetal force	կենտրոնաձիգ ուժ
+Circular motion	Շրջանային շարժում
+Fall and throw	Անկում և նետում
+Force and friction	Ուժ և շփում
+Spring	Զսպանակ
+Uniform acceleration	Հավասարաչափ արագացող շարժում
+Work and power	Աշխատանք և հզորություն
+clear all	մաքրել ամեն ինչ
+click	սեղմում
+click a body	սեղմել մարմինը
+common speed after	ընդհանուր արագությունը հետո
+contact	հպում
+create a body with parameters	ստեղծել մարմին պարամետրերով
+cube	խորանարդ
+custom	սեփական
+custom URL	սեփական հասցե
+custom, infinite	սեփական, անվերջ
+debug screen	մանրամասն էկրան
+delete selected	ջնջել ընտրվածը
+descent time	իջնելու ժամանակ
+direction	ուղղություն
+displacement	տեղափոխություն
+distance	հեռավորություն
+drag body (wheel — distance)	քաշել մարմինը (անիվ՝ հեռավորություն)
+e = 0.95 — nearly lossless bounces	e = 0.95 — գրեթե առանց կորստի ցատկեր
+e restitution	e առաձգականություն
+east (+X)	արևելք (+X)
+elastic	առաձգական
+elevation	բարձրացման անկյուն
+empty reply	դատարկ պատասխան
+energy	էներգիա
+energy lost	կորցրած էներգիա
+examples	օրինակներ
+extension	երկարացում
+failed	չպատասխանեց
+fall	անկում
+faster	ավելի արագ
+field of view	տեսադաշտ
+final speed	վերջնական արագություն
+first mass	առաջին զանգված
+first speed after	առաջինի արագությունը հետո
+first speed before	առաջինի արագությունը առաջ
+flight	թռիչք
+flight speed	թռիչքի արագություն
+flight time	թռիչքի ժամանակ
+fly	թռիչք
+flying, selecting, the hand	թռիչք, ընտրություն, ձեռք
+force	ուժ
+forces on selected body	ընտրված մարմնի ուժերը
+formula calculator	բանաձևերի հաշվիչ
+formulas	բանաձևեր
+frequency	հաճախություն
+friction coefficient	շփման գործակից
+friction force	շփման ուժ
+fullscreen	լիաէկրան
+g = 0 — bodies fly straight (Newton's 1st law)	g = 0 — մարմինները թռչում են ուղիղ (Նյուտոնի 1-ին օրենք)
+g = 3.71 m/s², rusty soil	g = 3.71 m/s², ժանգագույն հող
+g = 9.81 m/s², ordinary floor	g = 9.81 m/s², սովորական հատակ
+g is 2.5× Earth's (as if it had a solid surface)	g-ն 2.5 անգամ մեծ է երկրայինից (իբր պինդ մակերևույթ ունի)
+g is 6× lower, dusty regolith	g-ն 6 անգամ փոքր է, փոշոտ ռեգոլիթ
+graphs (drag with LMB to rewind)	գրաֆիկներ (ձախ կոճակով քաշել՝ հետ տալ)
+gravity	ծանրություն
+ground	գետին
+hand force	ձեռքի ուժ
+heading: azimuth	ուղղություն՝ ազիմուտ
+height	բարձրություն
+hold LMB	պահել ձախ կոճակը
+hold R	պահել R
+impact speed	հարվածի արագություն
+inclined plane	թեք հարթություն
+inelastic	ոչ առաձգական
+infinite	անվերջ
+initial height	սկզբնական բարձրություն
+initial speed	սկզբնական արագություն
+invalid or missing key	բանալին սխալ է կամ բացակայում է
+is reading the problem…	կարդում է խնդիրը…
+just before it broke	կոտրվելուց անմիջապես առաջ
+key	բանալի
+kinetic energy	կինետիկ էներգիա
+lands in	մինչև անկումը
+learn: lessons	ուսուցում՝ դասեր
+left	ձախ
+limit	սահման
+load mass	բեռի զանգված
+loaded	բեռնված է
+look at any moment	դիտել ցանկացած պահ
+mass	զանգված
+max height	առավելագույն բարձրություն
+model	մոդել
+motion along a parabola	շարժում պարաբոլով
+mouse captured	մկնիկը գրավված է
+mouse free	մկնիկն ազատ է
+mouse sensitivity	մկնիկի զգայունություն
+no	ոչ
+no connection	կապ չկա
+no credit on the account	հաշվին միջոց չկա
+no friction given — neglected (μ = 0)	շփումը նշված չէ — անտեսվում է (μ = 0)
+no quantities with units	միավորներով ոչ մի մեծություն
+normal force	հենարանի հակազդեցություն
+north (−Z)	հյուսիս (−Z)
+not given	տրված չէ
+nothing	ոչինչ
+of	/
+off	անջատված
+off (rules)	անջատված (կանոններ)
+ollama.com — install it, then: ollama pull qwen2.5:7b	ollama.com — տեղադրիր, ապա՝ ollama pull qwen2.5:7b
+on	միացված
+oscillation period	տատանման պարբերություն
+pause	դադար
+period	պարբերություն
+pitch	թեքում
+place a cube	դնել խորանարդ
+potential energy	պոտենցիալ էներգիա
+power	հզորություն
+problem from text	խնդիր տեքստից
+puck	տափօղակ
+radius	շառավիղ
+range	թռիչքի հեռավորություն
+rate limited	հարցումների սահմանափակում
+release mouse → deselect → menu	ազատել մկնիկը → հանել ընտրությունը → ցանկ
+reply is not JSON	պատասխանը JSON չէ
+rewind speed	հետ տալու արագություն
+right	աջ
+rotation YXZ	պտույտ YXZ
+same physics, different g	նույն ֆիզիկան, այլ g
+scale	մասշտաբ
+scooter	սկուտեր
+screenshot	սքրինշոթ
+second mass	երկրորդ զանգված
+second speed (towards — minus)	երկրորդի արագությունը (ընդառաջ՝ մինուս)
+second speed after	երկրորդի արագությունը հետո
+select	ընտրել
+show all quantities	ցույց տալ բոլոր մեծությունները
+simulation	սիմուլյացիա
+single step while paused	մեկ քայլ դադարի ժամանակ
+sled	սահնակ
+slope	թեքություն
+slope angle	թեքության անկյուն
+slope height	թեքության բարձրություն
+slope length	թեքության երկարություն
+solution and check	լուծում և ստուգում
+south (+Z)	հարավ (+Z)
+speed	արագություն
+speed at bottom	արագությունը ներքևում
+spring energy	զսպանակի էներգիա
+spring force	զսպանակի ուժ
+stiffness	կոշտություն
+stone	քար
+this help	այս օգնությունը
+throw	նետում
+time	ժամանակ
+to camera	մինչև տեսախցիկ
+to me	դեպի ինձ
+total energy	լրիվ էներգիա
+total momentum	ընդհանուր իմպուլս
+trajectory trail	շարժման հետագիծ
+up / down	վերև / ներքև
+velocity vectors	արագության վեկտորներ
+video lessons	վիդեոդասեր
+▶ Video lessons	▶ Վիդեոդասեր
+▶ Watch video	▶ Դիտել տեսանյութը
+‹ all lessons	‹ բոլոր դասերը
+‹ back	‹ նախորդը
+next ›	հաջորդը ›
+Short lessons: theory, a formula and a scene that shows it.	Կարճ դասեր՝ տեսություն, բանաձև և այն ցույց տվող տեսարան։
+west (−X)	արևմուտք (−X)
+wheel	անիվ
+wheel — speed · release R — launch · Esc — cancel	անիվ՝ արագություն · բաց թողնել R՝ արձակել · Esc՝ չեղարկել
+work	աշխատանք
+world object	աշխարհի օբյեկտ
+world objects (pillars, slopes, rocks)	աշխարհի օբյեկտներ (սյուներ, թեքություններ, քարեր)
+world: g, friction, restitution	աշխարհ՝ g, շփում, առաձգականություն
+yes	այո
+μ and e are shared by the floor and all bodies. e = 1 — lossless impact.	μ-ն և e-ն ընդհանուր են հատակի և բոլոր մարմինների համար։ e = 1 — հարված առանց կորստի։
+μ friction	μ շփում
+σ limit, Pa	σ սահման, Pa
+— no contact	— հպում չկա
+⏪ Rewind to the whole body	⏪ Վերադարձնել ամբողջական մարմինը
+, but couldn't tell what kind of motion this is. Supported: acceleration under a force, force → acceleration, free fall, throws, braking by friction, inclined plane, collisions. Write numbers with units: 400 kg, 54 km/h, 10 s, 30°, μ = 0.2.	, բայց չհասկացա, թե ինչ շարժում է։ Կարողանում եմ՝ արագացում ուժի ազդեցությամբ, ուժ → արագացում, ազատ անկում, նետում, արգելակում շփմամբ, թեք հարթություն, բախում։ Գրիր անգլերեն կամ ռուսերեն, միավորներով՝ 400 kg, 54 km/h, 10 s, 30°, μ = 0.2։
+A body breaks when the stress σ — contact force divided by cross-section — exceeds the material's strength.	Մարմինը կոտրվում է, երբ σ լարումը՝ հպման ուժը բաժանած հատույթի մակերեսին, գերազանցում է նյութի ամրությունը։
+Aim at a body and press LMB or E to select it: its values on the right, force arrows on the body, graphs below.	Նշանոցն ուղղիր մարմնին և սեղմիր ձախ կոճակը կամ E. աջում կլինեն մեծությունները, մարմնի վրա՝ ուժերի սլաքները, ներքևում՝ գրաֆիկները։
+An impact force is huge, though brief. The σ bar in the body panel shows the load. The fragments' momentum equals the body's.	Հարվածի ուժը հսկայական է, թեև կարճատև։ Մարմնի վահանակի σ գոտին ցույց է տալիս բեռնվածքը։ Բեկորների իմպուլսը հավասար է մարմնի իմպուլսին։
+Below are four graphs of the selected body: height, speed, acceleration and energy over time. The orange dot is "now". G hides or shows them.	Ներքևում ընտրված մարմնի չորս գրաֆիկներն են՝ բարձրություն, արագություն, արագացում և էներգիա՝ կախված ժամանակից։ Նարնջագույն կետը «հիմա»-ն է։ G՝ թաքցնել կամ ցույց տալ։
+Hold LMB on a body and drag — that's the "hand", a real force with a limit. Wheel moves it nearer or farther. RMB places a cube, Delete removes the selection, Backspace removes everything.	Պահիր ձախ կոճակը մարմնի վրա և քաշիր. դա «ձեռքն» է՝ իրական ուժ՝ սահմանով։ Անիվը մոտեցնում կամ հեռացնում է։ Աջ կոճակը խորանարդ է դնում, Delete-ը ջնջում է ընտրվածը, Backspace-ը՝ ամեն ինչ։
+Hold LMB on any graph and drag: the world moves through time with the mouse, showing where the body was, its speed and forces. At the left edge the graph keeps going into the past, up to a minute back.	Պահիր ձախ կոճակը ցանկացած գրաֆիկի վրա և քաշիր. աշխարհը մկնիկի հետ շարժվում է ժամանակի մեջ՝ երևում է, թե որտեղ էր մարմինը, ինչ արագություն և ուժեր ուներ։ Ձախ եզրին գրաֆիկը շարունակում է դեպի անցյալ՝ մինչև մեկ րոպե։
+Hold R to aim: you see where the body will land, the wheel sets the speed, release to launch. For exact speed and direction use "Launch" in the body card. K opens the formula calculator, F3 shows every number.	Պահիր R՝ նշան բռնելու համար. երևում է, թե ուր կընկնի մարմինը, անիվը փոխում է արագությունը, բաց թողնելիս արձակվում է։ Ճշգրիտ արագության և ուղղության համար օգտագործիր «Արձակել»-ը մարմնի քարտում։ K՝ բանաձևերի հաշվիչ, F3՝ բոլոր թվերը։
+Load: contact force / cross-section, relative to the strength limit (World panel). 100 % — the body breaks.	Բեռնվածք՝ հպման ուժ / հատույթ, ամրության սահմանի նկատմամբ («Աշխարհ» վահանակ)։ 100 % — մարմինը կոտրվում է։
+On a slope gravity splits into a part along it (mg·sin α) and a part pressing into it (mg·cos α = N).	Թեքության վրա ծանրության ուժը բաժանվում է երկու մասի՝ թեքության երկայնքով (mg·sin α) և սեղմող (mg·cos α = N)։
+On the "Trampoline" planet impacts are nearly elastic (e = 0.95): the ball bounces almost as high. Watch the energy graph — E drops in steps only at impacts.	«Բատուտ» մոլորակի վրա հարվածները գրեթե առաձգական են (e = 0.95). գնդակը ցատկում է գրեթե նույն բարձրությամբ։ Նայիր էներգիայի գրաֆիկին՝ E-ն աստիճաններով նվազում է միայն հարվածների ժամանակ։
+Release to really rewind time there — then run again or change something. A broken body stays selected: you can see its properties and graphs before the impact, and a button in its card makes it whole again. P pauses, "." steps once while paused, 1…5 sets time speed from 0.25× to 4×.	Բաց թող՝ ժամանակն իսկապես կվերադառնա այդ պահին, և կարող ես նորից գործարկել կամ ինչ-որ բան փոխել։ Կոտրված մարմինը մնում է ընտրված. երևում են նրա հատկություններն ու գրաֆիկները մինչև հարվածը, իսկ քարտի կոճակը այն նորից ամբողջական է դարձնում։ P՝ դադար, «.»՝ մեկ քայլ, 1…5՝ ժամանակի արագությունը 0.25×-ից 4×։
+Sliding friction opposes motion and equals μ·N, where N is the normal force (N = mg on level ground).	Սահքի շփումն ուղղված է շարժմանը հակառակ և հավասար է μ·N, որտեղ N-ը հենարանի հակազդեցությունն է (հորիզոնական հարթության վրա N = mg)։
+Speed grows linearly and distance as the square of time: a straight line on the speed graph, a parabola on the height graph.	Արագությունն աճում է գծայնորեն, իսկ ճանապարհը՝ ժամանակի քառակուսուն համեմատական. արագության գրաֆիկին ուղիղ է, բարձրության գրաֆիկին՝ պարաբոլ։
+The AI only reads the problem. Formulas compute the answer and the simulation checks it. The key stays in settings.cfg on this computer and goes only to the chosen provider.	ԱԲ-ն միայն կարդում է խնդիրը։ Պատասխանը հաշվում են բանաձևերը, ստուգում է սիմուլյացիան։ Բանալին պահվում է այս համակարգչի settings.cfg ֆայլում և ուղարկվում է միայն ընտրված մատակարարին։
+The answer is checked by simulation: the solution ends with formulas compared to the world. For tricky wording, connect an AI model in settings (DeepSeek, Gemini, Grok, Ollama…).	Պատասխանը ստուգվում է սիմուլյացիայով. լուծման վերջում բանաձևերը համեմատվում են աշխարհի հետ։ Բարդ ձևակերպման կամ այլ լեզվով խնդիրների համար կարգավորումներում միացրու ԱԲ (DeepSeek, Gemini, Grok, Ollama…)։
+The cube slides only if tan α > μ. The ball rolls with acceleration 5/7·g·sin α regardless of friction. Compare which is faster.	Խորանարդը սահում է միայն, եթե tan α > μ։ Գունդը գլորվում է 5/7·g·sin α արագացմամբ՝ անկախ շփումից։ Համեմատիր՝ որն է ավելի արագ։
+The orange line is the body's trail. In the "+ Body" panel you can set height, speed and angle and see the predicted path before throwing.	Նարնջագույն գիծը մարմնի հետագիծն է։ «+ Մարմին» վահանակում կարող ես տալ բարձրությունը, արագությունը և անկյունը և տեսնել կանխատեսված ուղին նետելուց առաջ։
+The slope of the speed graph is the acceleration: a straight line means constant a. The area under v(t) is the distance. At an impact a jumps in a sharp spike and v reverses — a dip to zero on |v|.	Արագության գրաֆիկի թեքությունը արագացումն է. ուղիղ գիծը նշանակում է հաստատուն a։ v(t)-ի տակի մակերեսը ճանապարհն է։ Հարվածի պահին a-ն կտրուկ թռչում է, իսկ v-ն փոխում է ուղղությունը՝ |v|-ն իջնում է մինչև զրո։
+The yellow ΣF arrow is the sum of all forces. It always points where the body accelerates. No ΣF — the velocity stays the same.	Դեղին ΣF սլաքը բոլոր ուժերի գումարն է։ Այն միշտ ուղղված է այնտեղ, ուր մարմինն արագանում է։ ΣF չկա՝ արագությունը չի փոխվում։
+Type a problem in the "Problem" panel in plain words. Vectoria finds the data, converts to SI, solves it and builds the scene.	Գրիր խնդիրը «Խնդիր» վահանակում՝ անգլերեն կամ ռուսերեն։ Vectoria-ն կգտնի տվյալները, կվերածի SI-ի, կլուծի և կկառուցի տեսարանը։
+When gravity is the only force, a body falls with constant acceleration g — 9.81 m/s² on Earth, the same for any mass.	Երբ ազդում է միայն ծանրության ուժը, մարմինն ընկնում է հաստատուն g արագացմամբ՝ Երկրի վրա 9.81 m/s², ցանկացած զանգվածի համար նույնը։

@@ -1,0 +1,31 @@
+# Build output
+/target
+
+# Personal settings: may contain an LLM API key - do NOT publish
+settings.cfg
+
+# Local build path (different for everyone; here it is outside OneDrive)
+/.cargo/config.toml
+
+# Self-test screenshots and run logs
+/screenshots
+/logs
+
+# Editors and system files
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+
+# Lesson videos are large files: share them as links (lessons/links.txt)
+lessons/*.mp4
+lessons/*.webm
+lessons/*.mkv
+lessons/*.mov
+
+# Release archives (package.bat)
+/dist
+
+# List of channel videos (collected automatically)
+/videos.tsv

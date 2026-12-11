@@ -1,0 +1,6 @@
+*.rs text eol=lf
+*.tsv text eol=lf
+*.wesl text eol=lf
+*.res binary
+*.ico binary
+*.png binary

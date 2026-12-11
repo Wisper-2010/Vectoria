@@ -1,0 +1,397 @@
+   PAUSED	   일시정지
+ is not smaller.	 쪽이 작지 않습니다.
+ won't move the body: static friction μmg = 	 로는 물체가 움직이지 않음: 정지 마찰 μmg = 
+ — static friction holds it on the slope.	 — 정지 마찰이 경사면에서 붙잡습니다.
+(Earth)	(지구)
+(Jupiter)	(목성)
+(Mars)	(화성)
+(Moon)	(달)
+(Newton's 2nd law)	(뉴턴 제2법칙)
+(for display)	(표시용)
+(given)	(문제 조건)
+(into heat and deformation)	(열과 변형으로)
+(mass cancels)	(질량은 소거됨)
++ Body	+ 물체
+- - formulas	- - 공식
+1 % low	하위 1 %
+A body breaks when contact force / cross-section > σ. The hand can't pull harder than its limit.	접촉력 / 단면적 > σ이면 물체가 부서집니다. 손은 한계보다 세게 당길 수 없습니다.
+A body's acceleration is proportional to the net force and inversely proportional to its mass.	물체의 가속도는 알짜힘에 비례하고 질량에 반비례합니다.
+A classical mechanics sandbox	고전역학 샌드박스
+A fall needs h > 0 and g > 0.	낙하에는 h > 0, g > 0이 필요합니다.
+A number is needed here (not negative for mass, time…).	숫자를 입력하세요(질량, 시간 등은 음수 불가).
+A sliding body decelerates at μg and travels v₀² / (2μg). Try the "Ice" planet — μ = 0.05.	미끄러지는 물체는 μg로 감속하며 v₀² / (2μg)만큼 이동합니다. '얼음' 행성(μ = 0.05)을 시험해 보세요.
+A slope longer than 200 m is too big for a scene.	200 m보다 긴 경사면은 장면에 너무 큽니다.
+A throw needs an initial speed.	던지려면 초기 속력이 필요합니다.
+A thrown body follows a parabola: constant horizontal speed, with g acting vertically.	던진 물체는 포물선을 그립니다. 수평 속력은 일정하고 수직으로는 g가 작용합니다.
+AI for problems	문제용 AI
+Acceleration under a force	힘에 의한 가속
+Along the slope: m·a = m·g·sin α − Ff,   across: N = m·g·cos α	경사 방향: m·a = m·g·sin α − Ff,   수직 방향: N = m·g·cos α
+Answer	답
+Anti-aliasing	안티앨리어싱
+Back	뒤로
+Ball	공
+Bodies	물체
+Body	물체
+Braking by friction	마찰에 의한 감속
+Broke at	부서진 시각
+By formulas	공식으로
+Calc	계산
+Calculator	계산기
+Camera	카메라
+Check by simulation	시뮬레이션 검증
+Chunk	구역
+Clear	지우기
+Click the world to capture the mouse and fly: WASD, Space up, Ctrl down, wheel changes flying speed.	월드를 클릭하면 마우스가 고정되고 날 수 있습니다: WASD, Space 위로, Ctrl 아래로, 휠은 비행 속도.
+Conservation of momentum:	운동량 보존:
+Continue	계속
+Controls	조작
+Copy	복사
+Create	만들기
+Cube	정육면체
+Delete body	물체 삭제
+Earth	지구
+Earth defaults	지구 기본값
+Earth g, but ice: μ = 0.05	g는 지구와 같고 얼음 바닥: μ = 0.05
+Elastic collision	탄성 충돌
+Elastic impact — kinetic energy is conserved too:	탄성 충돌 — 운동 에너지도 보존:
+Energy	에너지
+Energy lost:	손실 에너지:
+Esc — back	Esc — 뒤로
+F load	하중 F
+Facing	시선
+Fall time grows as 1/√g: on the Moon a body falls 2.5× longer. Pick a planet in the "World" panel.	낙하 시간은 1/√g에 비례합니다. 달에서는 2.5배 오래 걸립니다. 행성은 '월드' 패널에서 고르세요.
+Fill in what you know — the rest is computed instantly.	아는 값을 입력하면 나머지가 바로 계산됩니다.
+Find:	구할 것:
+Flight speed	비행 속도
+Force 	힘 
+Force → acceleration	힘 → 가속도
+Forces	힘
+Found	찾은 값:
+Fracture	파괴
+Free fall	자유 낙하
+Friction	마찰
+Fullscreen	전체 화면
+Give the body a velocity in any direction. To throw a new one, hold R.	물체에 원하는 방향의 속도를 줍니다. 새 물체를 던지려면 R을 누르고 있으세요.
+Given:	주어진 값:
+Glow (bloom)	빛 번짐 (bloom)
+Goes back to 1 s before the break and pauses.	부서지기 1초 전으로 돌아가 일시정지합니다.
+Graph	그래프
+Graph rewind	그래프 되감기
+Graphics	그래픽
+Graphs	그래프
+Help	도움말
+Horizontal throw	수평 투사
+Ice	얼음
+In a fall potential energy mgh turns into kinetic energy mv²/2, and their sum E is conserved.	낙하할 때 위치 에너지 mgh가 운동 에너지 mv²/2로 바뀌고, 그 합 E는 보존됩니다.
+In a problem only the relevant quantities are shown.	문제에서는 관련된 값만 표시됩니다.
+In zero g nothing slides down a slope — g > 0 is needed.	무중력에서는 경사면을 미끄러지지 않습니다 — g > 0이 필요합니다.
+In zero g the body won't fall — g > 0 is needed.	무중력에서는 떨어지지 않습니다 — g > 0이 필요합니다.
+Inclined plane	경사면
+Inelastic collision	비탄성 충돌
+Inelastic impact — the bodies move together afterwards:	비탄성 충돌 — 충돌 후 함께 움직임:
+Initial conditions	초기 조건
+Interface	인터페이스
+Invert mouse Y	마우스 Y축 반전
+Jupiter	목성
+KE rot	KE 회전
+LMB / E	왼쪽 버튼 / E
+Language	언어
+Launch	발사
+Learn	학습
+Less for a ball: it rolls. RMB places a cube on the slope, Backspace clears all.	공은 구르므로 더 작습니다. 오른쪽 버튼으로 경사면에 정육면체를 놓고, Backspace로 모두 지웁니다.
+Lessons from the Vectoria channel will appear here.	Vectoria 채널의 강의가 여기에 표시됩니다.
+Looking at	조준 대상
+Main menu  [Esc]	메인 메뉴  [Esc]
+Mars	화성
+Material	재질
+Moon	달
+Newton's second law	뉴턴 제2법칙
+No body selected (click / E)	선택된 물체 없음 (클릭 / E)
+No connection to YouTube — showing the saved list.	YouTube에 연결할 수 없음 — 저장된 목록을 표시합니다.
+Off: time jumps straight to the mouse.	꺼짐: 시간이 바로 마우스 위치로 이동합니다.
+Ollama (local)	Ollama (로컬)
+One more value is needed to find the rest.	나머지를 구하려면 값이 하나 더 필요합니다.
+Open the channel on YouTube	YouTube에서 채널 열기
+Original body	원래 물체
+Other planets	다른 행성
+Parsed by	분석:
+Parsed by rules.	규칙으로 분석했습니다.
+Pause / resume  [P]	일시정지 / 재개  [P]
+Paused	일시정지됨
+Physics step	물리 스텝
+Place plane	경사면 놓기
+Planet	행성
+Problem	문제
+Problem text with numbers and units…	영어나 러시아어로 된 문제 (숫자와 단위 포함)…
+Projectile at an angle	비스듬히 던지기
+Projectile motion	포물선 운동
+Properties and graphs before it broke.	부서지기 전의 속성과 그래프.
+Quit	종료
+RMB	오른쪽 버튼
+Read as	해석
+Reading graphs	그래프 읽기
+Refresh	새로고침
+Reset to defaults	기본값으로 재설정
+Rewinding time	시간 되감기
+Sandbox	샌드박스
+Selection	선택
+Settings	설정
+Shadows	그림자
+Show in 3D	3D로 보기
+Smooth rewind	부드러운 되감기
+Solution	풀이
+Solve a problem	문제 풀기
+Solve and show	풀고 보여주기
+Strength	강도
+The body won't slide: tan α = 	물체가 미끄러지지 않음: tan α = 
+The first body won't catch up with the second — no impact.	첫째 물체가 둘째를 따라잡지 못합니다 — 충돌 없음.
+The laws are the same, only g changes: 1.62 m/s² on the Moon, 3.71 on Mars, 24.79 on Jupiter.	법칙은 같고 g만 다릅니다: 달 1.62 m/s², 화성 3.71, 목성 24.79.
+The slope angle must be between 1° and 80°.	경사각은 1°에서 80° 사이여야 합니다.
+The speed of at least one body before the impact is needed.	충돌 전 적어도 한 물체의 속력이 필요합니다.
+The values contradict each other	값들이 서로 모순됩니다
+The world is infinite: areas are built around the camera as you fly.	월드는 무한합니다. 날아가면 카메라 주변에 구역이 만들어집니다.
+Thrown from the ground — the angle must be above 0°.	지면에서 던질 때는 각도가 0°보다 커야 합니다.
+Time	시간
+Time glides after the mouse while you drag a graph.	그래프를 끌면 시간이 마우스를 부드럽게 따라갑니다.
+Time must be positive.	시간은 양수여야 합니다.
+Time speed	시간 속도
+Top view: up is away from the camera, right is right. Drag the arrow.	위에서 본 모습: 위쪽은 카메라에서 멀어지는 방향, 오른쪽은 오른쪽. 화살표를 끄세요.
+Trail	자취
+Trampoline	트램펄린
+Try it	해보기
+Velocity vectors	속도 벡터
+Vertical sync	수직 동기화
+Video lessons	영상 강의
+View	보기
+Without friction (μ = 0) or gravity the body won't stop.	마찰(μ = 0)이나 중력이 없으면 물체가 멈추지 않습니다.
+World	월드
+Your own problem	나만의 문제
+Zero g	무중력
+\ndrag to rewind	\n끌어서 되감기
+\nrelease to go here	\n놓으면 여기로
+acceleration	가속도
+age	경과 시간
+aim; release to launch	조준; 놓으면 발사
+air resistance neglected	공기 저항 무시
+angle between F and s	F와 s 사이의 각
+angle to horizon	수평과의 각도
+angular speed	각속도
+applied force	가한 힘
+area under v(t)	v(t) 아래 넓이
+at	시각
+average speed	평균 속력
+away	멀리
+azimuth	방위각
+ball	공
+base	밑변
+before and after the impact	충돌 전후
+bodies break	물체가 부서짐
+body	물체
+body slides	물체가 미끄러짐
+body stays (static friction)	물체 정지 (정지 마찰)
+body under crosshair	조준한 물체
+braking	감속
+camera follows body	카메라가 물체를 따라감
+capture mouse	마우스 고정
+car	자동차
+centripetal acceleration	구심 가속도
+centripetal force	구심력
+Circular motion	원운동
+Fall and throw	낙하와 던지기
+Force and friction	힘과 마찰
+Spring	용수철
+Uniform acceleration	등가속도 운동
+Work and power	일과 일률
+clear all	모두 지우기
+click	클릭
+click a body	물체 클릭
+common speed after	충돌 후 공통 속력
+contact	접촉
+create a body with parameters	값을 정해 물체 만들기
+cube	정육면체
+custom	사용자 지정
+custom URL	사용자 지정 URL
+custom, infinite	사용자 지정, 무한
+debug screen	상세 화면
+delete selected	선택 항목 삭제
+descent time	내려오는 시간
+direction	방향
+displacement	변위
+distance	거리
+drag body (wheel — distance)	물체 끌기 (휠 — 거리)
+e = 0.95 — nearly lossless bounces	e = 0.95 — 거의 손실 없는 튕김
+e restitution	e 반발 계수
+east (+X)	동쪽 (+X)
+elastic	탄성
+elevation	고도각
+empty reply	빈 응답
+energy	에너지
+energy lost	손실 에너지
+examples	예제
+extension	늘어난 길이
+failed	실패
+fall	낙하
+faster	더 빠르게
+field of view	시야각
+final speed	나중 속력
+first mass	첫째 질량
+first speed after	첫째의 충돌 후 속력
+first speed before	첫째의 충돌 전 속력
+flight	비행
+flight speed	비행 속도
+flight time	비행 시간
+fly	비행
+flying, selecting, the hand	비행, 선택, 손
+force	힘
+forces on selected body	선택한 물체의 힘
+formula calculator	공식 계산기
+formulas	공식
+frequency	진동수
+friction coefficient	마찰 계수
+friction force	마찰력
+fullscreen	전체 화면
+g = 0 — bodies fly straight (Newton's 1st law)	g = 0 — 물체가 직진함 (뉴턴 제1법칙)
+g = 3.71 m/s², rusty soil	g = 3.71 m/s², 녹슨 빛의 흙
+g = 9.81 m/s², ordinary floor	g = 9.81 m/s², 보통 바닥
+g is 2.5× Earth's (as if it had a solid surface)	g는 지구의 2.5배 (단단한 표면이 있다고 가정)
+g is 6× lower, dusty regolith	g는 6분의 1, 먼지 덮인 표토
+graphs (drag with LMB to rewind)	그래프 (왼쪽 버튼으로 끌어 되감기)
+gravity	중력
+ground	지면
+hand force	손의 힘
+heading: azimuth	진행 방향: 방위각
+height	높이
+hold LMB	왼쪽 버튼 누르기
+hold R	R 누르기
+impact speed	충돌 속력
+inclined plane	경사면
+inelastic	비탄성
+infinite	무한
+initial height	처음 높이
+initial speed	처음 속력
+invalid or missing key	키가 없거나 잘못됨
+is reading the problem…	문제 읽는 중…
+just before it broke	부서지기 직전
+key	키
+kinetic energy	운동 에너지
+lands in	착지까지
+learn: lessons	학습: 강의
+left	왼쪽
+limit	한계
+load mass	추의 질량
+loaded	불러옴
+look at any moment	어느 순간이든 보기
+mass	질량
+max height	최고 높이
+model	모델
+motion along a parabola	포물선을 그리는 운동
+mouse captured	마우스 고정됨
+mouse free	마우스 자유
+mouse sensitivity	마우스 감도
+no	아니요
+no connection	연결 없음
+no credit on the account	계정 잔액 없음
+no friction given — neglected (μ = 0)	마찰 언급 없음 — 무시 (μ = 0)
+no quantities with units	단위가 있는 값 없음
+normal force	수직 항력
+north (−Z)	북쪽 (−Z)
+not given	주어지지 않음
+nothing	없음
+of	/
+off	끔
+off (rules)	끔 (규칙)
+ollama.com — install it, then: ollama pull qwen2.5:7b	ollama.com — 설치한 뒤: ollama pull qwen2.5:7b
+on	켬
+oscillation period	진동 주기
+pause	일시정지
+period	주기
+pitch	기울기
+place a cube	정육면체 놓기
+potential energy	위치 에너지
+power	일률
+problem from text	글로 된 문제 풀기
+puck	퍽
+radius	반지름
+range	수평 도달 거리
+rate limited	요청 한도 초과
+release mouse → deselect → menu	마우스 해제 → 선택 해제 → 메뉴
+reply is not JSON	응답이 JSON이 아님
+rewind speed	되감기 속도
+right	오른쪽
+rotation YXZ	회전 YXZ
+same physics, different g	같은 물리, 다른 g
+scale	배율
+scooter	킥보드
+screenshot	스크린샷
+second mass	둘째 질량
+second speed (towards — minus)	둘째 속력 (마주 오면 음수)
+second speed after	둘째의 충돌 후 속력
+select	선택
+show all quantities	모든 값 표시
+simulation	시뮬레이션
+single step while paused	일시정지 중 한 스텝
+sled	썰매
+slope	경사
+slope angle	경사각
+slope height	경사면 높이
+slope length	경사면 길이
+solution and check	풀이와 검증
+south (+Z)	남쪽 (+Z)
+speed	속력
+speed at bottom	바닥에서의 속력
+spring energy	용수철 에너지
+spring force	용수철 힘
+stiffness	용수철 상수
+stone	돌
+this help	이 도움말
+throw	던지기
+time	시간
+to camera	카메라까지
+to me	나에게
+total energy	전체 에너지
+total momentum	전체 운동량
+trajectory trail	궤적
+up / down	위 / 아래
+velocity vectors	속도 벡터
+video lessons	영상 강의
+▶ Video lessons	▶ 영상 강의
+▶ Watch video	▶ 영상 보기
+‹ all lessons	‹ 모든 강의
+‹ back	‹ 이전
+next ›	다음 ›
+Short lessons: theory, a formula and a scene that shows it.	짧은 강의: 이론, 공식, 그리고 보여주는 장면.
+west (−X)	서쪽 (−X)
+wheel	휠
+wheel — speed · release R — launch · Esc — cancel	휠 — 속력 · R 놓기 — 발사 · Esc — 취소
+work	일
+world object	월드 사물
+world objects (pillars, slopes, rocks)	월드 사물 (기둥, 경사, 바위)
+world: g, friction, restitution	월드: g, 마찰, 반발
+yes	예
+μ and e are shared by the floor and all bodies. e = 1 — lossless impact.	μ와 e는 바닥과 모든 물체에 공통입니다. e = 1은 손실 없는 충돌.
+μ friction	μ 마찰
+σ limit, Pa	σ 한계, Pa
+— no contact	— 접촉 없음
+⏪ Rewind to the whole body	⏪ 온전한 물체로 되감기
+, but couldn't tell what kind of motion this is. Supported: acceleration under a force, force → acceleration, free fall, throws, braking by friction, inclined plane, collisions. Write numbers with units: 400 kg, 54 km/h, 10 s, 30°, μ = 0.2.	. 하지만 어떤 운동인지 알 수 없습니다. 지원: 힘에 의한 가속, 힘 → 가속도, 자유 낙하, 던지기, 마찰 감속, 경사면, 충돌. 영어나 러시아어로 단위와 함께 쓰세요: 400 kg, 54 km/h, 10 s, 30°, μ = 0.2.
+A body breaks when the stress σ — contact force divided by cross-section — exceeds the material's strength.	응력 σ(접촉력 ÷ 단면적)가 재료의 강도를 넘으면 물체가 부서집니다.
+Aim at a body and press LMB or E to select it: its values on the right, force arrows on the body, graphs below.	물체를 조준하고 왼쪽 버튼이나 E를 누르면 선택됩니다. 오른쪽에 값, 물체에 힘 화살표, 아래에 그래프가 나옵니다.
+An impact force is huge, though brief. The σ bar in the body panel shows the load. The fragments' momentum equals the body's.	충돌 힘은 짧지만 엄청나게 큽니다. 물체 패널의 σ 막대가 하중을 보여 줍니다. 파편의 운동량 합은 원래 물체와 같습니다.
+Below are four graphs of the selected body: height, speed, acceleration and energy over time. The orange dot is "now". G hides or shows them.	아래에는 선택한 물체의 그래프 네 개(높이, 속력, 가속도, 에너지)가 있습니다. 주황색 점이 '지금'입니다. G로 숨기거나 표시합니다.
+Hold LMB on a body and drag — that's the "hand", a real force with a limit. Wheel moves it nearer or farther. RMB places a cube, Delete removes the selection, Backspace removes everything.	물체를 왼쪽 버튼으로 누른 채 끌면 '손'이 됩니다. 한계가 있는 진짜 힘입니다. 휠로 가깝게 또는 멀리, 오른쪽 버튼은 정육면체, Delete는 선택 삭제, Backspace는 모두 삭제.
+Hold LMB on any graph and drag: the world moves through time with the mouse, showing where the body was, its speed and forces. At the left edge the graph keeps going into the past, up to a minute back.	그래프를 왼쪽 버튼으로 누른 채 끌면 월드가 마우스를 따라 시간을 이동하며 물체의 위치, 속력, 힘을 보여 줍니다. 왼쪽 끝에서는 최대 1분 전까지 계속 과거로 갑니다.
+Hold R to aim: you see where the body will land, the wheel sets the speed, release to launch. For exact speed and direction use "Launch" in the body card. K opens the formula calculator, F3 shows every number.	R을 누르고 있으면 조준합니다. 떨어질 곳이 보이고, 휠로 속력을 정하고, 놓으면 발사됩니다. 정확한 속력과 방향은 물체 카드의 '발사'에서 정합니다. K는 공식 계산기, F3은 모든 수치.
+Load: contact force / cross-section, relative to the strength limit (World panel). 100 % — the body breaks.	하중: 접촉력 / 단면적을 강도 한계('월드' 패널)와 비교한 값. 100 %면 부서집니다.
+On a slope gravity splits into a part along it (mg·sin α) and a part pressing into it (mg·cos α = N).	경사면에서 중력은 경사 방향 성분(mg·sin α)과 누르는 성분(mg·cos α = N)으로 나뉩니다.
+On the "Trampoline" planet impacts are nearly elastic (e = 0.95): the ball bounces almost as high. Watch the energy graph — E drops in steps only at impacts.	'트램펄린' 행성에서는 충돌이 거의 탄성적(e = 0.95)이라 공이 거의 같은 높이로 튑니다. 에너지 그래프에서 E는 충돌할 때만 계단식으로 줄어듭니다.
+Release to really rewind time there — then run again or change something. A broken body stays selected: you can see its properties and graphs before the impact, and a button in its card makes it whole again. P pauses, "." steps once while paused, 1…5 sets time speed from 0.25× to 4×.	놓으면 시간이 실제로 그때로 돌아가 다시 실행하거나 무언가를 바꿀 수 있습니다. 부서진 물체는 선택된 채로 남아 충돌 전 속성과 그래프를 볼 수 있고, 카드의 버튼으로 온전하게 되돌립니다. P는 일시정지, '.'은 한 스텝, 1…5는 시간 속도 0.25×~4×.
+Sliding friction opposes motion and equals μ·N, where N is the normal force (N = mg on level ground).	운동 마찰력은 운동과 반대 방향이며 크기는 μ·N입니다. N은 수직 항력입니다(수평면에서 N = mg).
+Speed grows linearly and distance as the square of time: a straight line on the speed graph, a parabola on the height graph.	속력은 시간에 비례하고 거리는 시간의 제곱에 비례합니다. 속력 그래프는 직선, 높이 그래프는 포물선입니다.
+The AI only reads the problem. Formulas compute the answer and the simulation checks it. The key stays in settings.cfg on this computer and goes only to the chosen provider.	AI는 문제를 읽기만 합니다. 답은 공식으로 계산하고 시뮬레이션으로 검증합니다. 키는 이 컴퓨터의 settings.cfg에 저장되며 선택한 제공자에게만 전송됩니다.
+The answer is checked by simulation: the solution ends with formulas compared to the world. For tricky wording, connect an AI model in settings (DeepSeek, Gemini, Grok, Ollama…).	답은 시뮬레이션으로 검증되며 풀이 끝에서 공식과 월드의 결과를 비교합니다. 복잡한 문장이나 다른 언어의 문제는 설정에서 AI를 연결하세요(DeepSeek, Gemini, Grok, Ollama…).
+The cube slides only if tan α > μ. The ball rolls with acceleration 5/7·g·sin α regardless of friction. Compare which is faster.	정육면체는 tan α > μ일 때만 미끄러집니다. 공은 마찰과 관계없이 가속도 5/7·g·sin α로 구릅니다. 어느 쪽이 빠른지 비교해 보세요.
+The orange line is the body's trail. In the "+ Body" panel you can set height, speed and angle and see the predicted path before throwing.	주황색 선은 물체의 자취입니다. '+ 물체' 패널에서 높이, 속력, 각도를 정하면 던지기 전에 예상 경로가 보입니다.
+The slope of the speed graph is the acceleration: a straight line means constant a. The area under v(t) is the distance. At an impact a jumps in a sharp spike and v reverses — a dip to zero on |v|.	속력 그래프의 기울기가 가속도입니다. 직선이면 a가 일정합니다. v(t) 아래 넓이는 거리입니다. 충돌할 때 a는 뾰족하게 솟고 v는 방향이 바뀌어 |v|가 0까지 떨어집니다.
+The yellow ΣF arrow is the sum of all forces. It always points where the body accelerates. No ΣF — the velocity stays the same.	노란 화살표 ΣF는 모든 힘의 합입니다. 항상 가속하는 방향을 가리킵니다. ΣF가 없으면 속도는 변하지 않습니다.
+Type a problem in the "Problem" panel in plain words. Vectoria finds the data, converts to SI, solves it and builds the scene.	'문제' 패널에 영어나 러시아어로 문제를 쓰세요. Vectoria가 값을 찾아 SI로 바꾸고, 풀고, 장면을 만듭니다.
+When gravity is the only force, a body falls with constant acceleration g — 9.81 m/s² on Earth, the same for any mass.	중력만 작용하면 물체는 일정한 가속도 g로 떨어집니다. 지구에서는 9.81 m/s²이며 질량과 관계없습니다.

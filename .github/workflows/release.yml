@@ -1,0 +1,25 @@
+# Push a tag like v1.0.0 -> GitHub builds the Windows zip and publishes a release.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        run: cargo test --release --locked
+      - name: Build and zip
+        shell: cmd
+        run: package.bat
+      - name: Publish
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create $env:GITHUB_REF_NAME (Get-Item dist/*.zip).FullName --title "Vectoria $env:GITHUB_REF_NAME" --notes-file .github/release-notes.md

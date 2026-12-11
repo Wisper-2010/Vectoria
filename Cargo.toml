@@ -1,0 +1,50 @@
+[package]
+name = "vectoria"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+# All three crates must refer to the SAME bevy_ecs version, otherwise
+# components from bevy_rapier3d would be "foreign" types for our App.
+# Only the engine parts we need: audio, gamepads, glTF, animation, 2D and the
+# built-in Bevy UI are unused; without them the program is smaller and starts faster.
+bevy = { version = "0.20.1", default-features = false, features = [
+    "std", "multi_threaded", "async_executor", "bevy_asset", "bevy_log", "bevy_state",
+    "bevy_window", "bevy_winit", "x11", "bevy_render", "bevy_core_pipeline", "bevy_pbr",
+    "bevy_light", "bevy_post_process", "bevy_anti_alias", "bevy_gizmos", "bevy_gizmos_render",
+    "bevy_camera", "bevy_color", "bevy_image", "bevy_mesh", "bevy_shader", "bevy_material",
+    "tonemapping_luts", "ktx2", "zstd_rust", "png",
+] }
+bevy_egui = { version = "0.43.1", default-features = false, features = [
+    "render", "default_fonts", "manage_clipboard", "open_url",
+] }
+bevy_rapier3d = { version = "0.37.0", default-features = false, features = [
+    "dim3", "async-collider", "to-bevy-mesh",
+] }
+
+# LLM for parsing problem statements: an HTTP request to an OpenAI-compatible API
+# (DeepSeek, Gemini, Grok, OpenRouter, a local Ollama) and a JSON reply.
+ureq = { version = "2.12", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# Pictures for video lessons (YouTube covers are JPEG).
+zune-jpeg = "0.5"
+
+# Window icon, the same as the exe's. The version matches Bevy's.
+[target."cfg(windows)".dependencies]
+winit = { version = "0.30", default-features = false }
+
+# Our code is built fast (opt-level 1), dependencies with full optimisation.
+# Without this Bevy + Rapier give only a few FPS in a debug build.
+# Dependencies are compiled once, so this hardly affects rebuild time.
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+# Release build for distribution: smaller and without debug data.
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true

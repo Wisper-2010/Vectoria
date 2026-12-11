@@ -1,0 +1,397 @@
+   PAUSED	   一時停止中
+ is not smaller.	 のほうが小さくない。
+ won't move the body: static friction μmg = 	 では物体は動かない:静止摩擦 μmg = 
+ — static friction holds it on the slope.	 — 静止摩擦で斜面に留まる。
+(Earth)	(地球)
+(Jupiter)	(木星)
+(Mars)	(火星)
+(Moon)	(月)
+(Newton's 2nd law)	(運動の第2法則)
+(for display)	(表示用)
+(given)	(条件より)
+(into heat and deformation)	(熱と変形へ)
+(mass cancels)	(質量は消える)
++ Body	+ 物体
+- - formulas	- - 公式
+1 % low	下位 1 %
+A body breaks when contact force / cross-section > σ. The hand can't pull harder than its limit.	接触力 / 断面積 > σ になると物体は壊れます。手は上限より強く引けません。
+A body's acceleration is proportional to the net force and inversely proportional to its mass.	物体の加速度は合力に比例し、質量に反比例します。
+A classical mechanics sandbox	古典力学サンドボックス
+A fall needs h > 0 and g > 0.	落下には h > 0 と g > 0 が必要です。
+A number is needed here (not negative for mass, time…).	数値を入れてください(質量や時間は負にできません)。
+A sliding body decelerates at μg and travels v₀² / (2μg). Try the "Ice" planet — μ = 0.05.	滑る物体は μg で減速し、v₀² / (2μg) 進んで止まります。惑星「氷」(μ = 0.05)を試してみましょう。
+A slope longer than 200 m is too big for a scene.	200 m を超える斜面はシーンに収まりません。
+A throw needs an initial speed.	投げるには初速度が必要です。
+A thrown body follows a parabola: constant horizontal speed, with g acting vertically.	投げた物体は放物線を描きます。水平方向の速さは一定で、鉛直方向に g がはたらきます。
+AI for problems	問題用の AI
+Acceleration under a force	力による加速
+Along the slope: m·a = m·g·sin α − Ff,   across: N = m·g·cos α	斜面方向:m·a = m·g·sin α − Ff,   垂直方向:N = m·g·cos α
+Answer	答え
+Anti-aliasing	アンチエイリアス
+Back	戻る
+Ball	ボール
+Bodies	物体
+Body	物体
+Braking by friction	摩擦による減速
+Broke at	破壊時刻
+By formulas	公式による
+Calc	計算
+Calculator	計算機
+Camera	カメラ
+Check by simulation	シミュレーションで検証
+Chunk	区画
+Clear	クリア
+Click the world to capture the mouse and fly: WASD, Space up, Ctrl down, wheel changes flying speed.	世界をクリックするとマウスが固定され、飛べます:WASD、Space で上、Ctrl で下、ホイールで飛行速度。
+Conservation of momentum:	運動量保存則:
+Continue	続ける
+Controls	操作
+Copy	コピー
+Create	作成
+Cube	立方体
+Delete body	物体を削除
+Earth	地球
+Earth defaults	地球の設定に戻す
+Earth g, but ice: μ = 0.05	g は地球と同じ、地面は氷:μ = 0.05
+Elastic collision	弾性衝突
+Elastic impact — kinetic energy is conserved too:	弾性衝突 — 運動エネルギーも保存:
+Energy	エネルギー
+Energy lost:	失われたエネルギー:
+Esc — back	Esc — 戻る
+F load	荷重 F
+Facing	視線
+Fall time grows as 1/√g: on the Moon a body falls 2.5× longer. Pick a planet in the "World" panel.	落下時間は 1/√g に比例し、月では 2.5 倍長くかかります。惑星は「世界」パネルで選べます。
+Fill in what you know — the rest is computed instantly.	分かっている値を入れると、残りはすぐに計算されます。
+Find:	求めるもの:
+Flight speed	飛行速度
+Force 	力 
+Force → acceleration	力 → 加速度
+Forces	力
+Found	見つかった量:
+Fracture	破壊
+Free fall	自由落下
+Friction	摩擦
+Fullscreen	全画面
+Give the body a velocity in any direction. To throw a new one, hold R.	物体に好きな向きの速度を与えます。新しい物体を投げるには R を長押し。
+Given:	条件:
+Glow (bloom)	発光 (bloom)
+Goes back to 1 s before the break and pauses.	壊れる 1 秒前に戻って一時停止します。
+Graph	グラフ
+Graph rewind	グラフの巻き戻し
+Graphics	画質
+Graphs	グラフ
+Help	ヘルプ
+Horizontal throw	水平投射
+Ice	氷
+In a fall potential energy mgh turns into kinetic energy mv²/2, and their sum E is conserved.	落下中、位置エネルギー mgh は運動エネルギー mv²/2 に変わり、その和 E は保存されます。
+In a problem only the relevant quantities are shown.	問題では関係する量だけが表示されます。
+In zero g nothing slides down a slope — g > 0 is needed.	無重力では斜面を滑りません — g > 0 が必要です。
+In zero g the body won't fall — g > 0 is needed.	無重力では落下しません — g > 0 が必要です。
+Inclined plane	斜面
+Inelastic collision	非弾性衝突
+Inelastic impact — the bodies move together afterwards:	非弾性衝突 — 衝突後は一体で動く:
+Initial conditions	初期条件
+Interface	インターフェース
+Invert mouse Y	マウスの上下を反転
+Jupiter	木星
+KE rot	KE 回転
+LMB / E	左クリック / E
+Language	言語
+Launch	発射
+Learn	学習
+Less for a ball: it rolls. RMB places a cube on the slope, Backspace clears all.	ボールは転がるので小さくなります。右クリックで斜面に立方体を置き、Backspace で全消去。
+Lessons from the Vectoria channel will appear here.	Vectoria チャンネルの講座がここに表示されます。
+Looking at	照準先
+Main menu  [Esc]	メインメニュー  [Esc]
+Mars	火星
+Material	材質
+Moon	月
+Newton's second law	運動の第2法則
+No body selected (click / E)	物体が未選択(クリック / E)
+No connection to YouTube — showing the saved list.	YouTube に接続できません — 保存済みの一覧を表示中。
+Off: time jumps straight to the mouse.	オフ:時刻はすぐマウスの位置へ移動します。
+Ollama (local)	Ollama(ローカル)
+One more value is needed to find the rest.	残りを求めるには、あと 1 つ値が必要です。
+Open the channel on YouTube	YouTube でチャンネルを開く
+Original body	元の物体
+Other planets	ほかの惑星
+Parsed by	解析:
+Parsed by rules.	ルールで解析しました。
+Pause / resume  [P]	一時停止 / 再開  [P]
+Paused	一時停止中
+Physics step	物理ステップ
+Place plane	斜面を置く
+Planet	惑星
+Problem	問題
+Problem text with numbers and units…	問題文(英語かロシア語)を数値と単位つきで…
+Projectile at an angle	斜方投射
+Projectile motion	放物運動
+Properties and graphs before it broke.	壊れる前の特性とグラフ。
+Quit	終了
+RMB	右クリック
+Read as	解釈
+Reading graphs	グラフの読み方
+Refresh	更新
+Reset to defaults	初期設定に戻す
+Rewinding time	時間の巻き戻し
+Sandbox	サンドボックス
+Selection	選択
+Settings	設定
+Shadows	影
+Show in 3D	3D で表示
+Smooth rewind	なめらかな巻き戻し
+Solution	解法
+Solve a problem	問題を解く
+Solve and show	解いて表示
+Strength	強度
+The body won't slide: tan α = 	物体は滑らない:tan α = 
+The first body won't catch up with the second — no impact.	1 つ目の物体は 2 つ目に追いつけません — 衝突しません。
+The laws are the same, only g changes: 1.62 m/s² on the Moon, 3.71 on Mars, 24.79 on Jupiter.	法則は同じで、変わるのは g だけです:月 1.62 m/s²、火星 3.71、木星 24.79。
+The slope angle must be between 1° and 80°.	斜面の角度は 1°〜80° にしてください。
+The speed of at least one body before the impact is needed.	衝突前の少なくとも一方の速さが必要です。
+The values contradict each other	値が矛盾しています
+The world is infinite: areas are built around the camera as you fly.	世界は無限です。飛ぶにつれてカメラの周りに区画が作られます。
+Thrown from the ground — the angle must be above 0°.	地面から投げる場合、角度は 0° より大きくしてください。
+Time	時間
+Time glides after the mouse while you drag a graph.	グラフを引くと、時間がマウスをなめらかに追います。
+Time must be positive.	時間は正の値にしてください。
+Time speed	時間の速さ
+Top view: up is away from the camera, right is right. Drag the arrow.	上から見た図:上がカメラから遠ざかる向き、右は右。矢印をドラッグします。
+Trail	軌跡
+Trampoline	トランポリン
+Try it	試す
+Velocity vectors	速度ベクトル
+Vertical sync	垂直同期
+Video lessons	ビデオ講座
+View	表示
+Without friction (μ = 0) or gravity the body won't stop.	摩擦(μ = 0)や重力がないと物体は止まりません。
+World	世界
+Your own problem	自分の問題
+Zero g	無重力
+\ndrag to rewind	\nドラッグで巻き戻し
+\nrelease to go here	\n離すとここへ
+acceleration	加速度
+age	経過時間
+aim; release to launch	狙う。離すと発射
+air resistance neglected	空気抵抗は無視
+angle between F and s	F と s のなす角
+angle to horizon	水平面との角度
+angular speed	角速度
+applied force	加えた力
+area under v(t)	v(t) の下の面積
+at	時刻
+average speed	平均の速さ
+away	奥へ
+azimuth	方位角
+ball	ボール
+base	底辺
+before and after the impact	衝突の前後
+bodies break	物体が壊れる
+body	物体
+body slides	物体は滑る
+body stays (static friction)	物体は動かない(静止摩擦)
+body under crosshair	照準の物体
+braking	減速
+camera follows body	カメラが物体を追う
+capture mouse	マウスを固定
+car	自動車
+centripetal acceleration	向心加速度
+centripetal force	向心力
+Circular motion	円運動
+Fall and throw	落下と投射
+Force and friction	力と摩擦
+Spring	ばね
+Uniform acceleration	等加速度運動
+Work and power	仕事と仕事率
+clear all	すべて消す
+click	クリック
+click a body	物体をクリック
+common speed after	衝突後の共通の速さ
+contact	接触
+create a body with parameters	値を指定して物体を作る
+cube	立方体
+custom	カスタム
+custom URL	カスタム URL
+custom, infinite	カスタム、無限
+debug screen	詳細画面
+delete selected	選択を削除
+descent time	下りの時間
+direction	向き
+displacement	変位
+distance	距離
+drag body (wheel — distance)	物体を引く(ホイール — 距離)
+e = 0.95 — nearly lossless bounces	e = 0.95 — ほぼ損失なしで跳ねる
+e restitution	e 反発係数
+east (+X)	東 (+X)
+elastic	弾性
+elevation	仰角
+empty reply	応答が空です
+energy	エネルギー
+energy lost	失われたエネルギー
+examples	例題
+extension	伸び
+failed	は失敗しました
+fall	落下
+faster	加速
+field of view	視野角
+final speed	終速度
+first mass	1 つ目の質量
+first speed after	1 つ目の衝突後の速さ
+first speed before	1 つ目の衝突前の速さ
+flight	飛行
+flight speed	飛行速度
+flight time	飛行時間
+fly	飛ぶ
+flying, selecting, the hand	飛行、選択、手
+force	力
+forces on selected body	選択した物体の力
+formula calculator	公式計算機
+formulas	公式
+frequency	振動数
+friction coefficient	摩擦係数
+friction force	摩擦力
+fullscreen	全画面
+g = 0 — bodies fly straight (Newton's 1st law)	g = 0 — 物体は直進する(運動の第1法則)
+g = 3.71 m/s², rusty soil	g = 3.71 m/s²、赤さび色の地面
+g = 9.81 m/s², ordinary floor	g = 9.81 m/s²、普通の床
+g is 2.5× Earth's (as if it had a solid surface)	g は地球の 2.5 倍(固い地面があると仮定)
+g is 6× lower, dusty regolith	g は 6 分の 1、ちりの積もった地面
+graphs (drag with LMB to rewind)	グラフ(左ドラッグで巻き戻し)
+gravity	重力
+ground	地面
+hand force	手の力
+heading: azimuth	進行方向:方位角
+height	高さ
+hold LMB	左ボタン長押し
+hold R	R 長押し
+impact speed	衝突時の速さ
+inclined plane	斜面
+inelastic	非弾性
+infinite	無限
+initial height	初めの高さ
+initial speed	初速度
+invalid or missing key	キーが無効か未入力です
+is reading the problem…	が問題を読んでいます…
+just before it broke	壊れる直前
+key	キー
+kinetic energy	運動エネルギー
+lands in	着地まで
+learn: lessons	学習:レッスン
+left	左
+limit	限界
+load mass	おもりの質量
+loaded	読み込み済み
+look at any moment	どの瞬間でも見られる
+mass	質量
+max height	最高点の高さ
+model	モデル
+motion along a parabola	放物線を描く運動
+mouse captured	マウス固定中
+mouse free	マウス自由
+mouse sensitivity	マウス感度
+no	いいえ
+no connection	接続できません
+no credit on the account	アカウントの残高がありません
+no friction given — neglected (μ = 0)	摩擦の指定なし — 無視 (μ = 0)
+no quantities with units	単位つきの量なし
+normal force	垂直抗力
+north (−Z)	北 (−Z)
+not given	未指定
+nothing	なし
+of	/
+off	オフ
+off (rules)	オフ(ルール)
+ollama.com — install it, then: ollama pull qwen2.5:7b	ollama.com — インストール後:ollama pull qwen2.5:7b
+on	オン
+oscillation period	振動の周期
+pause	一時停止
+period	周期
+pitch	上下角
+place a cube	立方体を置く
+potential energy	位置エネルギー
+power	仕事率
+problem from text	文章から問題を解く
+puck	パック
+radius	半径
+range	水平到達距離
+rate limited	回数制限に達しました
+release mouse → deselect → menu	マウス解放 → 選択解除 → メニュー
+reply is not JSON	応答が JSON ではありません
+rewind speed	巻き戻しの速さ
+right	右
+rotation YXZ	回転 YXZ
+same physics, different g	同じ物理、違う g
+scale	拡大率
+scooter	キックスクーター
+screenshot	スクリーンショット
+second mass	2 つ目の質量
+second speed (towards — minus)	2 つ目の速さ(向かい合うなら負)
+second speed after	2 つ目の衝突後の速さ
+select	選択
+show all quantities	すべての量を表示
+simulation	シミュレーション
+single step while paused	停止中に 1 ステップ
+sled	そり
+slope	斜面
+slope angle	斜面の角度
+slope height	斜面の高さ
+slope length	斜面の長さ
+solution and check	解答と検証
+south (+Z)	南 (+Z)
+speed	速さ
+speed at bottom	下端での速さ
+spring energy	ばねのエネルギー
+spring force	ばねの力
+stiffness	ばね定数
+stone	石
+this help	このヘルプ
+throw	投げる
+time	時間
+to camera	カメラまで
+to me	手前へ
+total energy	全エネルギー
+total momentum	全運動量
+trajectory trail	軌跡
+up / down	上 / 下
+velocity vectors	速度ベクトル
+video lessons	ビデオ講座
+▶ Video lessons	▶ ビデオ講座
+▶ Watch video	▶ 動画を見る
+‹ all lessons	‹ レッスン一覧
+‹ back	‹ 前へ
+next ›	次へ ›
+Short lessons: theory, a formula and a scene that shows it.	短いレッスン:理論、公式、それを示すシーン。
+west (−X)	西 (−X)
+wheel	ホイール
+wheel — speed · release R — launch · Esc — cancel	ホイール — 速さ · R を離す — 発射 · Esc — 取消
+work	仕事
+world object	世界の物
+world objects (pillars, slopes, rocks)	世界の物(柱、斜面、岩)
+world: g, friction, restitution	世界:g、摩擦、反発
+yes	はい
+μ and e are shared by the floor and all bodies. e = 1 — lossless impact.	μ と e は床とすべての物体に共通です。e = 1 は損失のない衝突。
+μ friction	μ 摩擦
+σ limit, Pa	σ 限界、Pa
+— no contact	— 接触なし
+⏪ Rewind to the whole body	⏪ 壊れる前に戻す
+, but couldn't tell what kind of motion this is. Supported: acceleration under a force, force → acceleration, free fall, throws, braking by friction, inclined plane, collisions. Write numbers with units: 400 kg, 54 km/h, 10 s, 30°, μ = 0.2.	。ただし、どの運動か分かりませんでした。対応:力による加速、力 → 加速度、自由落下、投射、摩擦による減速、斜面、衝突。英語かロシア語で、単位つきで書いてください:400 kg, 54 km/h, 10 s, 30°, μ = 0.2。
+A body breaks when the stress σ — contact force divided by cross-section — exceeds the material's strength.	応力 σ(接触力 ÷ 断面積)が材料の強度を超えると物体は壊れます。
+Aim at a body and press LMB or E to select it: its values on the right, force arrows on the body, graphs below.	物体に照準を合わせ、左クリックか E で選択します。右に値、物体に力の矢印、下にグラフが出ます。
+An impact force is huge, though brief. The σ bar in the body panel shows the load. The fragments' momentum equals the body's.	衝突の力は短い時間でも非常に大きくなります。物体パネルの σ バーが負荷を示します。破片の運動量の和は元の物体と等しくなります。
+Below are four graphs of the selected body: height, speed, acceleration and energy over time. The orange dot is "now". G hides or shows them.	下には選択した物体の 4 つのグラフ(高さ、速さ、加速度、エネルギー)があります。オレンジの点が「今」。G で表示を切り替えます。
+Hold LMB on a body and drag — that's the "hand", a real force with a limit. Wheel moves it nearer or farther. RMB places a cube, Delete removes the selection, Backspace removes everything.	物体を左ボタンで押したまま引くと「手」になります。上限のある本物の力です。ホイールで前後、右クリックで立方体を置き、Delete で選択を削除、Backspace で全消去。
+Hold LMB on any graph and drag: the world moves through time with the mouse, showing where the body was, its speed and forces. At the left edge the graph keeps going into the past, up to a minute back.	グラフを左ボタンで押したまま引くと、世界がマウスと一緒に時間を移動し、物体の位置、速さ、力が見えます。左端ではさらに過去へ、最大 1 分前まで進みます。
+Hold R to aim: you see where the body will land, the wheel sets the speed, release to launch. For exact speed and direction use "Launch" in the body card. K opens the formula calculator, F3 shows every number.	R を長押しで狙います。落下地点が見え、ホイールで速さを変え、離すと発射。正確な速さと向きは物体カードの「発射」で。K は公式計算機、F3 はすべての数値を表示。
+Load: contact force / cross-section, relative to the strength limit (World panel). 100 % — the body breaks.	負荷:接触力 / 断面積と強度限界の比(「世界」パネル)。100 % で壊れます。
+On a slope gravity splits into a part along it (mg·sin α) and a part pressing into it (mg·cos α = N).	斜面では重力が、斜面に沿う成分 (mg·sin α) と斜面を押す成分 (mg·cos α = N) に分かれます。
+On the "Trampoline" planet impacts are nearly elastic (e = 0.95): the ball bounces almost as high. Watch the energy graph — E drops in steps only at impacts.	惑星「トランポリン」では衝突がほぼ弾性的 (e = 0.95) で、ボールはほぼ同じ高さまで跳ねます。エネルギーのグラフでは、E は衝突のときだけ段階的に減ります。
+Release to really rewind time there — then run again or change something. A broken body stays selected: you can see its properties and graphs before the impact, and a button in its card makes it whole again. P pauses, "." steps once while paused, 1…5 sets time speed from 0.25× to 4×.	離すと時間が本当にそこへ戻り、再生したり条件を変えたりできます。壊れた物体は選択されたままで、衝突前の特性とグラフが見られ、カードのボタンで元に戻せます。P で一時停止、「.」で 1 ステップ、1…5 で時間の速さを 0.25×〜4× に。
+Sliding friction opposes motion and equals μ·N, where N is the normal force (N = mg on level ground).	動摩擦力は運動と逆向きで、大きさは μ·N。N は垂直抗力です(水平面では N = mg)。
+Speed grows linearly and distance as the square of time: a straight line on the speed graph, a parabola on the height graph.	速さは時間に比例し、距離は時間の 2 乗に比例します。速さのグラフは直線、高さのグラフは放物線です。
+The AI only reads the problem. Formulas compute the answer and the simulation checks it. The key stays in settings.cfg on this computer and goes only to the chosen provider.	AI は問題文を読むだけです。答えは公式で計算し、シミュレーションで確かめます。キーはこのパソコンの settings.cfg に保存され、選んだ提供元にだけ送られます。
+The answer is checked by simulation: the solution ends with formulas compared to the world. For tricky wording, connect an AI model in settings (DeepSeek, Gemini, Grok, Ollama…).	答えはシミュレーションで確かめ、解法の最後に公式と世界の結果を比べます。複雑な文章やほかの言語の問題には、設定で AI を接続してください(DeepSeek、Gemini、Grok、Ollama…)。
+The cube slides only if tan α > μ. The ball rolls with acceleration 5/7·g·sin α regardless of friction. Compare which is faster.	立方体は tan α > μ のときだけ滑ります。ボールは摩擦に関係なく加速度 5/7·g·sin α で転がります。どちらが速いか比べましょう。
+The orange line is the body's trail. In the "+ Body" panel you can set height, speed and angle and see the predicted path before throwing.	オレンジの線は物体の軌跡です。「+ 物体」パネルで高さ、速さ、角度を決めると、投げる前に予測軌道が見えます。
+The slope of the speed graph is the acceleration: a straight line means constant a. The area under v(t) is the distance. At an impact a jumps in a sharp spike and v reverses — a dip to zero on |v|.	速さのグラフの傾きが加速度で、直線なら a は一定です。v(t) の下の面積が距離です。衝突では a が鋭く跳ね上がり、v の向きが変わるため |v| はゼロまで落ち込みます。
+The yellow ΣF arrow is the sum of all forces. It always points where the body accelerates. No ΣF — the velocity stays the same.	黄色の矢印 ΣF はすべての力の和で、いつも加速する向きを指します。ΣF がなければ速度は変わりません。
+Type a problem in the "Problem" panel in plain words. Vectoria finds the data, converts to SI, solves it and builds the scene.	「問題」パネルに英語かロシア語で問題を書いてください。Vectoria がデータを見つけ、SI 単位に直し、解いてシーンを作ります。
+When gravity is the only force, a body falls with constant acceleration g — 9.81 m/s² on Earth, the same for any mass.	重力だけがはたらくとき、物体は一定の加速度 g で落下します。地球では 9.81 m/s² で、質量によりません。

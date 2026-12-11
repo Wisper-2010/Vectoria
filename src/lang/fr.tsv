@@ -1,0 +1,397 @@
+   PAUSED	   EN PAUSE
+ is not smaller.	 n'est pas plus petit.
+ won't move the body: static friction μmg = 	 ne déplace pas le corps : frottement statique μmg = 
+ — static friction holds it on the slope.	 — le frottement statique le retient sur la pente.
+(Earth)	(Terre)
+(Jupiter)	(Jupiter)
+(Mars)	(Mars)
+(Moon)	(Lune)
+(Newton's 2nd law)	(2e loi de Newton)
+(for display)	(pour l'affichage)
+(given)	(donné)
+(into heat and deformation)	(en chaleur et déformation)
+(mass cancels)	(la masse se simplifie)
++ Body	+ Corps
+- - formulas	- - formules
+1 % low	1 % pires
+A body breaks when contact force / cross-section > σ. The hand can't pull harder than its limit.	Un corps se brise quand force de contact / section > σ. La main ne tire pas plus fort que sa limite.
+A body's acceleration is proportional to the net force and inversely proportional to its mass.	L'accélération d'un corps est proportionnelle à la force résultante et inversement proportionnelle à sa masse.
+A classical mechanics sandbox	Un bac à sable de mécanique classique
+A fall needs h > 0 and g > 0.	Une chute exige h > 0 et g > 0.
+A number is needed here (not negative for mass, time…).	Il faut un nombre ici (non négatif pour la masse, le temps…).
+A sliding body decelerates at μg and travels v₀² / (2μg). Try the "Ice" planet — μ = 0.05.	Un corps qui glisse ralentit à μg et parcourt v₀² / (2μg). Essayez la planète « Glace » — μ = 0.05.
+A slope longer than 200 m is too big for a scene.	Une pente de plus de 200 m est trop grande pour la scène.
+A throw needs an initial speed.	Un lancer exige une vitesse initiale.
+A thrown body follows a parabola: constant horizontal speed, with g acting vertically.	Un corps lancé décrit une parabole : vitesse horizontale constante, g agit verticalement.
+AI for problems	IA pour les problèmes
+Acceleration under a force	Accélération sous une force
+Along the slope: m·a = m·g·sin α − Ff,   across: N = m·g·cos α	Le long de la pente : m·a = m·g·sin α − Ff,   perpendiculairement : N = m·g·cos α
+Answer	Réponse
+Anti-aliasing	Anticrénelage
+Back	Retour
+Ball	Balle
+Bodies	Corps
+Body	Corps
+Braking by friction	Freinage par frottement
+Broke at	Brisé à
+By formulas	D'après les formules
+Calc	Calcul
+Calculator	Calculatrice
+Camera	Caméra
+Check by simulation	Vérification par simulation
+Chunk	Zone
+Clear	Effacer
+Click the world to capture the mouse and fly: WASD, Space up, Ctrl down, wheel changes flying speed.	Cliquez dans le monde pour capturer la souris et voler : WASD, Espace monte, Ctrl descend, la molette change la vitesse.
+Conservation of momentum:	Conservation de la quantité de mouvement :
+Continue	Continuer
+Controls	Commandes
+Copy	Copier
+Create	Créer
+Cube	Cube
+Delete body	Supprimer le corps
+Earth	Terre
+Earth defaults	Comme sur Terre
+Earth g, but ice: μ = 0.05	g terrestre, mais glace : μ = 0.05
+Elastic collision	Choc élastique
+Elastic impact — kinetic energy is conserved too:	Choc élastique — l'énergie cinétique est aussi conservée :
+Energy	Énergie
+Energy lost:	Énergie perdue :
+Esc — back	Échap — retour
+F load	F charge
+Facing	Regard
+Fall time grows as 1/√g: on the Moon a body falls 2.5× longer. Pick a planet in the "World" panel.	Le temps de chute croît comme 1/√g : sur la Lune, la chute dure 2.5 fois plus. Choisissez une planète dans le panneau « Monde ».
+Fill in what you know — the rest is computed instantly.	Remplissez ce que vous connaissez — le reste est calculé aussitôt.
+Find:	Trouver :
+Flight speed	Vitesse de vol
+Force 	Une force de 
+Force → acceleration	Force → accélération
+Forces	Forces
+Found	Trouvé :
+Fracture	Rupture
+Free fall	Chute libre
+Friction	Frottement
+Fullscreen	Plein écran
+Give the body a velocity in any direction. To throw a new one, hold R.	Donnez au corps une vitesse dans n'importe quelle direction. Pour en lancer un nouveau, maintenez R.
+Given:	Données :
+Glow (bloom)	Lueur (bloom)
+Goes back to 1 s before the break and pauses.	Revient 1 s avant la rupture et met en pause.
+Graph	Graphique
+Graph rewind	Rembobinage des graphiques
+Graphics	Graphismes
+Graphs	Graphiques
+Help	Aide
+Horizontal throw	Lancer horizontal
+Ice	Glace
+In a fall potential energy mgh turns into kinetic energy mv²/2, and their sum E is conserved.	Lors d'une chute, l'énergie potentielle mgh se transforme en énergie cinétique mv²/2 ; leur somme E est conservée.
+In a problem only the relevant quantities are shown.	Dans un problème, seules les grandeurs utiles sont affichées.
+In zero g nothing slides down a slope — g > 0 is needed.	En apesanteur, rien ne glisse sur une pente — il faut g > 0.
+In zero g the body won't fall — g > 0 is needed.	En apesanteur, le corps ne tombe pas — il faut g > 0.
+Inclined plane	Plan incliné
+Inelastic collision	Choc inélastique
+Inelastic impact — the bodies move together afterwards:	Choc inélastique — les corps repartent ensemble :
+Initial conditions	Conditions initiales
+Interface	Interface
+Invert mouse Y	Inverser l'axe Y de la souris
+Jupiter	Jupiter
+KE rot	Ec rot
+LMB / E	Clic gauche / E
+Language	Langue
+Launch	Lancer
+Learn	Cours
+Less for a ball: it rolls. RMB places a cube on the slope, Backspace clears all.	Moins pour une balle : elle roule. Le clic droit pose un cube sur la pente, Retour arrière efface tout.
+Lessons from the Vectoria channel will appear here.	Les leçons de la chaîne Vectoria apparaîtront ici.
+Looking at	Visée
+Main menu  [Esc]	Menu principal  [Échap]
+Mars	Mars
+Material	Matériau
+Moon	Lune
+Newton's second law	Deuxième loi de Newton
+No body selected (click / E)	Aucun corps sélectionné (clic / E)
+No connection to YouTube — showing the saved list.	Pas de connexion à YouTube — liste enregistrée affichée.
+Off: time jumps straight to the mouse.	Désactivé : le temps saute directement sous la souris.
+Ollama (local)	Ollama (local)
+One more value is needed to find the rest.	Il faut encore une valeur pour trouver le reste.
+Open the channel on YouTube	Ouvrir la chaîne YouTube
+Original body	Corps d'origine
+Other planets	Autres planètes
+Parsed by	Analysé par
+Parsed by rules.	Analysé par règles.
+Pause / resume  [P]	Pause / reprise  [P]
+Paused	En pause
+Physics step	Pas de physique
+Place plane	Placer le plan
+Planet	Planète
+Problem	Problème
+Problem text with numbers and units…	Énoncé en anglais ou en russe, avec nombres et unités…
+Projectile at an angle	Lancer oblique
+Projectile motion	Mouvement d'un projectile
+Properties and graphs before it broke.	Propriétés et graphiques avant la rupture.
+Quit	Quitter
+RMB	Clic droit
+Read as	Compris comme
+Reading graphs	Lire les graphiques
+Refresh	Actualiser
+Reset to defaults	Réinitialiser
+Rewinding time	Remonter le temps
+Sandbox	Bac à sable
+Selection	Sélection
+Settings	Paramètres
+Shadows	Ombres
+Show in 3D	Voir en 3D
+Smooth rewind	Rembobinage fluide
+Solution	Solution
+Solve a problem	Résoudre un problème
+Solve and show	Résoudre et montrer
+Strength	Résistance
+The body won't slide: tan α = 	Le corps ne glisse pas : tan α = 
+The first body won't catch up with the second — no impact.	Le premier corps ne rattrapera pas le second — pas de choc.
+The laws are the same, only g changes: 1.62 m/s² on the Moon, 3.71 on Mars, 24.79 on Jupiter.	Les lois sont les mêmes, seul g change : 1.62 m/s² sur la Lune, 3.71 sur Mars, 24.79 sur Jupiter.
+The slope angle must be between 1° and 80°.	L'angle de la pente doit être entre 1° et 80°.
+The speed of at least one body before the impact is needed.	Il faut la vitesse d'au moins un corps avant le choc.
+The values contradict each other	Les valeurs se contredisent
+The world is infinite: areas are built around the camera as you fly.	Le monde est infini : les zones se construisent autour de la caméra pendant le vol.
+Thrown from the ground — the angle must be above 0°.	Lancé depuis le sol — l'angle doit dépasser 0°.
+Time	Temps
+Time glides after the mouse while you drag a graph.	Le temps suit la souris en douceur quand vous tirez un graphique.
+Time must be positive.	Le temps doit être positif.
+Time speed	Vitesse du temps
+Top view: up is away from the camera, right is right. Drag the arrow.	Vue de dessus : le haut s'éloigne de la caméra, la droite est à droite. Faites glisser la flèche.
+Trail	Trace
+Trampoline	Trampoline
+Try it	Essayer
+Velocity vectors	Vecteurs vitesse
+Vertical sync	Synchronisation verticale
+Video lessons	Leçons vidéo
+View	Affichage
+Without friction (μ = 0) or gravity the body won't stop.	Sans frottement (μ = 0) ni gravité, le corps ne s'arrête pas.
+World	Monde
+Your own problem	Votre propre problème
+Zero g	Apesanteur
+\ndrag to rewind	\ntirer pour rembobiner
+\nrelease to go here	\nrelâcher pour venir ici
+acceleration	accélération
+age	âge
+aim; release to launch	viser ; relâcher pour lancer
+air resistance neglected	résistance de l'air négligée
+angle between F and s	angle entre F et s
+angle to horizon	angle avec l'horizontale
+angular speed	vitesse angulaire
+applied force	force appliquée
+area under v(t)	aire sous v(t)
+at	instant
+average speed	vitesse moyenne
+away	loin de moi
+azimuth	azimut
+ball	balle
+base	base
+before and after the impact	avant et après le choc
+bodies break	les corps se brisent
+body	corps
+body slides	le corps glisse
+body stays (static friction)	le corps reste (frottement statique)
+body under crosshair	corps sous le viseur
+braking	freinage
+camera follows body	la caméra suit le corps
+capture mouse	capturer la souris
+car	voiture
+centripetal acceleration	accélération centripète
+centripetal force	force centripète
+Circular motion	Mouvement circulaire
+Fall and throw	Chute et lancer
+Force and friction	Force et frottement
+Spring	Ressort
+Uniform acceleration	Mouvement uniformément accéléré
+Work and power	Travail et puissance
+clear all	tout effacer
+click	clic
+click a body	cliquer un corps
+common speed after	vitesse commune après
+contact	contact
+create a body with parameters	créer un corps avec paramètres
+cube	cube
+custom	personnalisée
+custom URL	URL personnalisée
+custom, infinite	personnalisée, infinie
+debug screen	écran détaillé
+delete selected	supprimer la sélection
+descent time	durée de descente
+direction	direction
+displacement	déplacement
+distance	distance
+drag body (wheel — distance)	tirer le corps (molette — distance)
+e = 0.95 — nearly lossless bounces	e = 0.95 — rebonds presque sans perte
+e restitution	e restitution
+east (+X)	est (+X)
+elastic	élastique
+elevation	élévation
+empty reply	réponse vide
+energy	énergie
+energy lost	énergie perdue
+examples	exemples
+extension	allongement
+failed	a échoué
+fall	chute
+faster	plus vite
+field of view	champ de vision
+final speed	vitesse finale
+first mass	première masse
+first speed after	première vitesse après
+first speed before	première vitesse avant
+flight	vol
+flight speed	vitesse de vol
+flight time	durée de vol
+fly	voler
+flying, selecting, the hand	voler, sélectionner, la main
+force	force
+forces on selected body	forces sur le corps choisi
+formula calculator	calculatrice de formules
+formulas	formules
+frequency	fréquence
+friction coefficient	coefficient de frottement
+friction force	force de frottement
+fullscreen	plein écran
+g = 0 — bodies fly straight (Newton's 1st law)	g = 0 — les corps vont tout droit (1re loi de Newton)
+g = 3.71 m/s², rusty soil	g = 3.71 m/s², sol couleur rouille
+g = 9.81 m/s², ordinary floor	g = 9.81 m/s², sol ordinaire
+g is 2.5× Earth's (as if it had a solid surface)	g est 2.5 fois celui de la Terre (comme si le sol était solide)
+g is 6× lower, dusty regolith	g 6 fois plus faible, régolithe poussiéreux
+graphs (drag with LMB to rewind)	graphiques (tirer au clic gauche pour rembobiner)
+gravity	pesanteur
+ground	sol
+hand force	force de la main
+heading: azimuth	cap : azimut
+height	hauteur
+hold LMB	maintenir clic gauche
+hold R	maintenir R
+impact speed	vitesse d'impact
+inclined plane	plan incliné
+inelastic	inélastique
+infinite	infinie
+initial height	hauteur initiale
+initial speed	vitesse initiale
+invalid or missing key	clé absente ou invalide
+is reading the problem…	lit l'énoncé…
+just before it broke	juste avant la rupture
+key	clé
+kinetic energy	énergie cinétique
+lands in	au sol dans
+learn: lessons	cours : leçons
+left	à gauche
+limit	limite
+load mass	masse suspendue
+loaded	chargé
+look at any moment	revoir n'importe quel instant
+mass	masse
+max height	hauteur maximale
+model	modèle
+motion along a parabola	mouvement parabolique
+mouse captured	souris capturée
+mouse free	souris libre
+mouse sensitivity	sensibilité de la souris
+no	non
+no connection	pas de connexion
+no credit on the account	compte sans crédit
+no friction given — neglected (μ = 0)	frottement non donné — négligé (μ = 0)
+no quantities with units	aucune grandeur avec unité
+normal force	réaction normale
+north (−Z)	nord (−Z)
+not given	non donné
+nothing	rien
+of	sur
+off	désactivé
+off (rules)	désactivée (règles)
+ollama.com — install it, then: ollama pull qwen2.5:7b	ollama.com — installez-le, puis : ollama pull qwen2.5:7b
+on	activé
+oscillation period	période d'oscillation
+pause	pause
+period	période
+pitch	inclinaison
+place a cube	poser un cube
+potential energy	énergie potentielle
+power	puissance
+problem from text	problème à partir d'un texte
+puck	palet
+radius	rayon
+range	portée
+rate limited	trop de requêtes
+release mouse → deselect → menu	libérer la souris → désélectionner → menu
+reply is not JSON	la réponse n'est pas du JSON
+rewind speed	vitesse de rembobinage
+right	à droite
+rotation YXZ	rotation YXZ
+same physics, different g	même physique, autre g
+scale	échelle
+scooter	trottinette
+screenshot	capture d'écran
+second mass	deuxième masse
+second speed (towards — minus)	deuxième vitesse (vers l'autre — moins)
+second speed after	deuxième vitesse après
+select	sélectionner
+show all quantities	afficher toutes les grandeurs
+simulation	simulation
+single step while paused	un pas pendant la pause
+sled	luge
+slope	pente
+slope angle	angle de la pente
+slope height	hauteur de la pente
+slope length	longueur de la pente
+solution and check	solution et vérification
+south (+Z)	sud (+Z)
+speed	vitesse
+speed at bottom	vitesse en bas
+spring energy	énergie du ressort
+spring force	force du ressort
+stiffness	raideur
+stone	pierre
+this help	cette aide
+throw	lancer
+time	temps
+to camera	distance caméra
+to me	vers moi
+total energy	énergie totale
+total momentum	quantité de mouvement totale
+trajectory trail	trace de la trajectoire
+up / down	monter / descendre
+velocity vectors	vecteurs vitesse
+video lessons	leçons vidéo
+▶ Video lessons	▶ Leçons vidéo
+▶ Watch video	▶ Voir la vidéo
+‹ all lessons	‹ toutes les leçons
+‹ back	‹ précédent
+next ›	suivant ›
+Short lessons: theory, a formula and a scene that shows it.	Leçons courtes : théorie, formule et scène qui la montre.
+west (−X)	ouest (−X)
+wheel	molette
+wheel — speed · release R — launch · Esc — cancel	molette — vitesse · relâcher R — lancer · Échap — annuler
+work	travail
+world object	objet du monde
+world objects (pillars, slopes, rocks)	objets du monde (piliers, pentes, rochers)
+world: g, friction, restitution	monde : g, frottement, restitution
+yes	oui
+μ and e are shared by the floor and all bodies. e = 1 — lossless impact.	μ et e sont communs au sol et à tous les corps. e = 1 — choc sans perte.
+μ friction	μ frottement
+σ limit, Pa	σ limite, Pa
+— no contact	— pas de contact
+⏪ Rewind to the whole body	⏪ Revenir au corps intact
+, but couldn't tell what kind of motion this is. Supported: acceleration under a force, force → acceleration, free fall, throws, braking by friction, inclined plane, collisions. Write numbers with units: 400 kg, 54 km/h, 10 s, 30°, μ = 0.2.	, mais le type de mouvement n'est pas reconnu. Pris en charge : accélération sous une force, force → accélération, chute libre, lancers, freinage par frottement, plan incliné, chocs. Écrivez en anglais ou en russe, avec unités : 400 kg, 54 km/h, 10 s, 30°, μ = 0.2.
+A body breaks when the stress σ — contact force divided by cross-section — exceeds the material's strength.	Un corps se brise quand la contrainte σ — force de contact divisée par la section — dépasse la résistance du matériau.
+Aim at a body and press LMB or E to select it: its values on the right, force arrows on the body, graphs below.	Visez un corps et appuyez sur le clic gauche ou E pour le sélectionner : ses valeurs à droite, les flèches des forces sur le corps, les graphiques en bas.
+An impact force is huge, though brief. The σ bar in the body panel shows the load. The fragments' momentum equals the body's.	La force d'un choc est énorme, bien que brève. La barre σ du panneau du corps montre la charge. La quantité de mouvement des fragments égale celle du corps.
+Below are four graphs of the selected body: height, speed, acceleration and energy over time. The orange dot is "now". G hides or shows them.	En bas, quatre graphiques du corps choisi : hauteur, vitesse, accélération et énergie en fonction du temps. Le point orange est « maintenant ». G les masque ou les affiche.
+Hold LMB on a body and drag — that's the "hand", a real force with a limit. Wheel moves it nearer or farther. RMB places a cube, Delete removes the selection, Backspace removes everything.	Maintenez le clic gauche sur un corps et tirez : c'est la « main », une vraie force avec une limite. La molette l'approche ou l'éloigne. Le clic droit pose un cube, Suppr efface la sélection, Retour arrière efface tout.
+Hold LMB on any graph and drag: the world moves through time with the mouse, showing where the body was, its speed and forces. At the left edge the graph keeps going into the past, up to a minute back.	Maintenez le clic gauche sur un graphique et tirez : le monde se déplace dans le temps avec la souris et montre où était le corps, sa vitesse et ses forces. Au bord gauche, le graphique continue vers le passé, jusqu'à une minute.
+Hold R to aim: you see where the body will land, the wheel sets the speed, release to launch. For exact speed and direction use "Launch" in the body card. K opens the formula calculator, F3 shows every number.	Maintenez R pour viser : on voit où le corps tombera, la molette règle la vitesse, relâchez pour lancer. Pour une vitesse et une direction exactes, utilisez « Lancer » dans la fiche du corps. K ouvre la calculatrice, F3 montre tous les nombres.
+Load: contact force / cross-section, relative to the strength limit (World panel). 100 % — the body breaks.	Charge : force de contact / section, par rapport à la limite de résistance (panneau Monde). À 100 %, le corps se brise.
+On a slope gravity splits into a part along it (mg·sin α) and a part pressing into it (mg·cos α = N).	Sur une pente, le poids se décompose en une partie le long de la pente (mg·sin α) et une partie qui appuie dessus (mg·cos α = N).
+On the "Trampoline" planet impacts are nearly elastic (e = 0.95): the ball bounces almost as high. Watch the energy graph — E drops in steps only at impacts.	Sur la planète « Trampoline », les chocs sont presque élastiques (e = 0.95) : la balle rebondit presque aussi haut. Regardez le graphique d'énergie : E ne baisse par paliers qu'aux chocs.
+Release to really rewind time there — then run again or change something. A broken body stays selected: you can see its properties and graphs before the impact, and a button in its card makes it whole again. P pauses, "." steps once while paused, 1…5 sets time speed from 0.25× to 4×.	Relâchez pour remonter réellement le temps jusque-là, puis relancez ou changez quelque chose. Un corps brisé reste sélectionné : on voit ses propriétés et ses graphiques avant le choc, et un bouton de sa fiche le rend entier. P met en pause, « . » avance d'un pas en pause, 1…5 règle la vitesse du temps de 0.25× à 4×.
+Sliding friction opposes motion and equals μ·N, where N is the normal force (N = mg on level ground).	Le frottement de glissement s'oppose au mouvement et vaut μ·N, où N est la réaction du support (N = mg sur sol horizontal).
+Speed grows linearly and distance as the square of time: a straight line on the speed graph, a parabola on the height graph.	La vitesse croît linéairement et la distance comme le carré du temps : une droite sur le graphique de vitesse, une parabole sur celui de hauteur.
+The AI only reads the problem. Formulas compute the answer and the simulation checks it. The key stays in settings.cfg on this computer and goes only to the chosen provider.	L'IA ne fait que lire l'énoncé. Les formules calculent la réponse et la simulation la vérifie. La clé reste dans settings.cfg sur cet ordinateur et n'est envoyée qu'au fournisseur choisi.
+The answer is checked by simulation: the solution ends with formulas compared to the world. For tricky wording, connect an AI model in settings (DeepSeek, Gemini, Grok, Ollama…).	La réponse est vérifiée par simulation : la solution se termine par la comparaison des formules avec le monde. Pour un énoncé complexe ou dans une autre langue, connectez une IA dans les paramètres (DeepSeek, Gemini, Grok, Ollama…).
+The cube slides only if tan α > μ. The ball rolls with acceleration 5/7·g·sin α regardless of friction. Compare which is faster.	Le cube ne glisse que si tan α > μ. La balle roule avec une accélération 5/7·g·sin α, quel que soit le frottement. Comparez lequel va le plus vite.
+The orange line is the body's trail. In the "+ Body" panel you can set height, speed and angle and see the predicted path before throwing.	La ligne orange est la trace du corps. Dans le panneau « + Corps », réglez la hauteur, la vitesse et l'angle : la trajectoire prévue s'affiche avant le lancer.
+The slope of the speed graph is the acceleration: a straight line means constant a. The area under v(t) is the distance. At an impact a jumps in a sharp spike and v reverses — a dip to zero on |v|.	La pente du graphique de vitesse est l'accélération : une droite signifie a constante. L'aire sous v(t) est la distance. Lors d'un choc, a monte en pic et v s'inverse — un creux jusqu'à zéro sur |v|.
+The yellow ΣF arrow is the sum of all forces. It always points where the body accelerates. No ΣF — the velocity stays the same.	La flèche jaune ΣF est la somme de toutes les forces. Elle pointe toujours dans le sens de l'accélération. Sans ΣF, la vitesse ne change pas.
+Type a problem in the "Problem" panel in plain words. Vectoria finds the data, converts to SI, solves it and builds the scene.	Écrivez un problème dans le panneau « Problème », en anglais ou en russe. Vectoria trouve les données, les convertit en SI, le résout et construit la scène.
+When gravity is the only force, a body falls with constant acceleration g — 9.81 m/s² on Earth, the same for any mass.	Quand la pesanteur est la seule force, un corps tombe avec une accélération constante g — 9.81 m/s² sur Terre, la même pour toute masse.

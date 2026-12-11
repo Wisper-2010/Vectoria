@@ -1,0 +1,397 @@
+   PAUSED	   已暂停
+ is not smaller.	 不小于它。
+ won't move the body: static friction μmg = 	 推不动物体:静摩擦 μmg = 
+ — static friction holds it on the slope.	 — 静摩擦使它停在斜面上。
+(Earth)	(地球)
+(Jupiter)	(木星)
+(Mars)	(火星)
+(Moon)	(月球)
+(Newton's 2nd law)	(牛顿第二定律)
+(for display)	(用于演示)
+(given)	(已知)
+(into heat and deformation)	(转化为热和形变)
+(mass cancels)	(质量约去)
++ Body	+ 物体
+- - formulas	- - 公式
+1 % low	最低 1 %
+A body breaks when contact force / cross-section > σ. The hand can't pull harder than its limit.	接触力 / 截面积 > σ 时物体会破裂。手的拉力不会超过上限。
+A body's acceleration is proportional to the net force and inversely proportional to its mass.	物体的加速度与合力成正比,与质量成反比。
+A classical mechanics sandbox	经典力学沙盒
+A fall needs h > 0 and g > 0.	下落需要 h > 0 且 g > 0。
+A number is needed here (not negative for mass, time…).	这里需要填数字(质量、时间等不能为负)。
+A sliding body decelerates at μg and travels v₀² / (2μg). Try the "Ice" planet — μ = 0.05.	滑动的物体以 μg 减速,滑行 v₀² / (2μg)。试试“冰面”星球,μ = 0.05。
+A slope longer than 200 m is too big for a scene.	超过 200 m 的斜面太大,无法搭建场景。
+A throw needs an initial speed.	抛出需要初速度。
+A thrown body follows a parabola: constant horizontal speed, with g acting vertically.	抛出的物体沿抛物线运动:水平速度不变,竖直方向受 g 作用。
+AI for problems	解题 AI
+Acceleration under a force	受力加速
+Along the slope: m·a = m·g·sin α − Ff,   across: N = m·g·cos α	沿斜面:m·a = m·g·sin α − Ff,   垂直斜面:N = m·g·cos α
+Answer	答案
+Anti-aliasing	抗锯齿
+Back	返回
+Ball	球
+Bodies	物体
+Body	物体
+Braking by friction	摩擦制动
+Broke at	破裂于
+By formulas	按公式
+Calc	计算
+Calculator	计算器
+Camera	相机
+Check by simulation	模拟验证
+Chunk	区块
+Clear	清除
+Click the world to capture the mouse and fly: WASD, Space up, Ctrl down, wheel changes flying speed.	点击世界锁定鼠标即可飞行:WASD 移动,Space 上升,Ctrl 下降,滚轮调节飞行速度。
+Conservation of momentum:	动量守恒:
+Continue	继续
+Controls	操作
+Copy	复制
+Create	创建
+Cube	立方体
+Delete body	删除物体
+Earth	地球
+Earth defaults	恢复地球参数
+Earth g, but ice: μ = 0.05	地球重力,但地面是冰:μ = 0.05
+Elastic collision	弹性碰撞
+Elastic impact — kinetic energy is conserved too:	弹性碰撞 — 动能也守恒:
+Energy	能量
+Energy lost:	损失的能量:
+Esc — back	Esc — 返回
+F load	载荷 F
+Facing	朝向
+Fall time grows as 1/√g: on the Moon a body falls 2.5× longer. Pick a planet in the "World" panel.	下落时间与 1/√g 成正比:在月球上要长 2.5 倍。可在“世界”面板中选择星球。
+Fill in what you know — the rest is computed instantly.	填入已知量,其余立即算出。
+Find:	求:
+Flight speed	飞行速度
+Force 	力 
+Force → acceleration	力 → 加速度
+Forces	力
+Found	已找到:
+Fracture	破裂
+Free fall	自由落体
+Friction	摩擦
+Fullscreen	全屏
+Give the body a velocity in any direction. To throw a new one, hold R.	给物体任意方向的速度。要抛出新物体,请按住 R。
+Given:	已知:
+Glow (bloom)	辉光 (bloom)
+Goes back to 1 s before the break and pauses.	回到破裂前 1 秒并暂停。
+Graph	图表
+Graph rewind	图表回放
+Graphics	画面
+Graphs	图表
+Help	帮助
+Horizontal throw	平抛运动
+Ice	冰面
+In a fall potential energy mgh turns into kinetic energy mv²/2, and their sum E is conserved.	下落时势能 mgh 转化为动能 mv²/2,二者之和 E 守恒。
+In a problem only the relevant quantities are shown.	解题时只显示相关的量。
+In zero g nothing slides down a slope — g > 0 is needed.	失重时物体不会沿斜面下滑 — 需要 g > 0。
+In zero g the body won't fall — g > 0 is needed.	失重时物体不会下落 — 需要 g > 0。
+Inclined plane	斜面
+Inelastic collision	非弹性碰撞
+Inelastic impact — the bodies move together afterwards:	非弹性碰撞 — 碰后两物体一起运动:
+Initial conditions	初始条件
+Interface	界面
+Invert mouse Y	鼠标上下反转
+Jupiter	木星
+KE rot	转动 KE
+LMB / E	左键 / E
+Language	语言
+Launch	发射
+Learn	学习
+Less for a ball: it rolls. RMB places a cube on the slope, Backspace clears all.	球会滚动,因此更小。右键在斜面上放置立方体,Backspace 全部清除。
+Lessons from the Vectoria channel will appear here.	Vectoria 频道的课程会显示在这里。
+Looking at	瞄准
+Main menu  [Esc]	主菜单  [Esc]
+Mars	火星
+Material	材料
+Moon	月球
+Newton's second law	牛顿第二定律
+No body selected (click / E)	未选择物体(点击 / E)
+No connection to YouTube — showing the saved list.	无法连接 YouTube — 显示已保存的列表。
+Off: time jumps straight to the mouse.	已关闭:时间立即跳到鼠标处。
+Ollama (local)	Ollama(本地)
+One more value is needed to find the rest.	还需要一个量才能求出其余的。
+Open the channel on YouTube	在 YouTube 打开频道
+Original body	原物体
+Other planets	其他星球
+Parsed by	解析:
+Parsed by rules.	已按规则解析。
+Pause / resume  [P]	暂停 / 继续  [P]
+Paused	已暂停
+Physics step	物理步长
+Place plane	放置斜面
+Planet	星球
+Problem	题目
+Problem text with numbers and units…	用英语或俄语输入题目,含数字和单位…
+Projectile at an angle	斜抛运动
+Projectile motion	抛体运动
+Properties and graphs before it broke.	破裂前的属性和图表。
+Quit	退出
+RMB	右键
+Read as	理解为
+Reading graphs	读懂图表
+Refresh	刷新
+Reset to defaults	恢复默认设置
+Rewinding time	时间回放
+Sandbox	沙盒
+Selection	选择
+Settings	设置
+Shadows	阴影
+Show in 3D	3D 演示
+Smooth rewind	平滑回放
+Solution	解答
+Solve a problem	解题
+Solve and show	求解并演示
+Strength	强度
+The body won't slide: tan α = 	物体不会下滑:tan α = 
+The first body won't catch up with the second — no impact.	第一个物体追不上第二个 — 不会碰撞。
+The laws are the same, only g changes: 1.62 m/s² on the Moon, 3.71 on Mars, 24.79 on Jupiter.	定律相同,只有 g 不同:月球 1.62 m/s²,火星 3.71,木星 24.79。
+The slope angle must be between 1° and 80°.	斜面倾角必须在 1° 到 80° 之间。
+The speed of at least one body before the impact is needed.	至少需要一个物体碰撞前的速度。
+The values contradict each other	各量相互矛盾
+The world is infinite: areas are built around the camera as you fly.	世界是无限的:飞行时区域会在相机周围生成。
+Thrown from the ground — the angle must be above 0°.	从地面抛出时,角度必须大于 0°。
+Time	时间
+Time glides after the mouse while you drag a graph.	拖动图表时,时间会平滑地跟随鼠标。
+Time must be positive.	时间必须为正。
+Time speed	时间速度
+Top view: up is away from the camera, right is right. Drag the arrow.	俯视图:上方为远离相机,右方为右。拖动箭头。
+Trail	轨迹
+Trampoline	蹦床
+Try it	试一试
+Velocity vectors	速度矢量
+Vertical sync	垂直同步
+Video lessons	视频课程
+View	视图
+Without friction (μ = 0) or gravity the body won't stop.	没有摩擦(μ = 0)或重力,物体不会停下。
+World	世界
+Your own problem	自己的题目
+Zero g	失重
+\ndrag to rewind	\n拖动以回放
+\nrelease to go here	\n松开即到此处
+acceleration	加速度
+age	存在时间
+aim; release to launch	瞄准;松开发射
+air resistance neglected	忽略空气阻力
+angle between F and s	F 与 s 的夹角
+angle to horizon	与水平面夹角
+angular speed	角速度
+applied force	外力
+area under v(t)	v(t) 下的面积
+at	时刻
+average speed	平均速度
+away	远离
+azimuth	方位角
+ball	球
+base	底边
+before and after the impact	碰撞前后
+bodies break	物体会破裂
+body	物体
+body slides	物体下滑
+body stays (static friction)	物体静止(静摩擦)
+body under crosshair	准星下的物体
+braking	制动
+camera follows body	相机跟随物体
+capture mouse	锁定鼠标
+car	汽车
+centripetal acceleration	向心加速度
+centripetal force	向心力
+Circular motion	圆周运动
+Fall and throw	落体与抛体
+Force and friction	力与摩擦
+Spring	弹簧
+Uniform acceleration	匀变速运动
+Work and power	功与功率
+clear all	全部清除
+click	点击
+click a body	点击物体
+common speed after	碰后共同速度
+contact	接触
+create a body with parameters	按参数创建物体
+cube	立方体
+custom	自定义
+custom URL	自定义网址
+custom, infinite	自定义,无限
+debug screen	详细信息
+delete selected	删除所选
+descent time	下滑时间
+direction	方向
+displacement	位移
+distance	距离
+drag body (wheel — distance)	拖动物体(滚轮 — 距离)
+e = 0.95 — nearly lossless bounces	e = 0.95 — 几乎无损的反弹
+e restitution	e 恢复系数
+east (+X)	东 (+X)
+elastic	弹性
+elevation	仰角
+empty reply	回复为空
+energy	能量
+energy lost	损失的能量
+examples	示例
+extension	形变量
+failed	失败
+fall	下落
+faster	加速
+field of view	视野
+final speed	末速度
+first mass	第一个质量
+first speed after	第一个碰后速度
+first speed before	第一个碰前速度
+flight	飞行
+flight speed	飞行速度
+flight time	飞行时间
+fly	飞行
+flying, selecting, the hand	飞行、选择、手
+force	力
+forces on selected body	所选物体的受力
+formula calculator	公式计算器
+formulas	公式
+frequency	频率
+friction coefficient	摩擦系数
+friction force	摩擦力
+fullscreen	全屏
+g = 0 — bodies fly straight (Newton's 1st law)	g = 0 — 物体沿直线飞行(牛顿第一定律)
+g = 3.71 m/s², rusty soil	g = 3.71 m/s²,铁锈色土壤
+g = 9.81 m/s², ordinary floor	g = 9.81 m/s²,普通地面
+g is 2.5× Earth's (as if it had a solid surface)	g 是地球的 2.5 倍(假设有固体表面)
+g is 6× lower, dusty regolith	g 只有 1/6,布满尘土的月壤
+graphs (drag with LMB to rewind)	图表(左键拖动可回放)
+gravity	重力
+ground	地面
+hand force	手的力
+heading: azimuth	运动方向:方位角
+height	高度
+hold LMB	按住左键
+hold R	按住 R
+impact speed	落地速度
+inclined plane	斜面
+inelastic	非弹性
+infinite	无限
+initial height	初始高度
+initial speed	初速度
+invalid or missing key	密钥无效或缺失
+is reading the problem…	正在读题…
+just before it broke	破裂前一刻
+key	密钥
+kinetic energy	动能
+lands in	落地还需
+learn: lessons	学习:课程
+left	左
+limit	极限
+load mass	重物质量
+loaded	已加载
+look at any moment	查看任意时刻
+mass	质量
+max height	最大高度
+model	模型
+motion along a parabola	沿抛物线运动
+mouse captured	鼠标已锁定
+mouse free	鼠标自由
+mouse sensitivity	鼠标灵敏度
+no	否
+no connection	无连接
+no credit on the account	账户余额不足
+no friction given — neglected (μ = 0)	未给出摩擦 — 忽略 (μ = 0)
+no quantities with units	没有带单位的量
+normal force	支持力
+north (−Z)	北 (−Z)
+not given	未给出
+nothing	无
+of	/
+off	关
+off (rules)	关(按规则)
+ollama.com — install it, then: ollama pull qwen2.5:7b	ollama.com — 安装后运行:ollama pull qwen2.5:7b
+on	开
+oscillation period	振动周期
+pause	暂停
+period	周期
+pitch	俯仰角
+place a cube	放置立方体
+potential energy	势能
+power	功率
+problem from text	文字题求解
+puck	冰球
+radius	半径
+range	射程
+rate limited	请求过于频繁
+release mouse → deselect → menu	释放鼠标 → 取消选择 → 菜单
+reply is not JSON	回复不是 JSON
+rewind speed	回放速度
+right	右
+rotation YXZ	旋转 YXZ
+same physics, different g	同样的物理,不同的 g
+scale	缩放
+scooter	滑板车
+screenshot	截图
+second mass	第二个质量
+second speed (towards — minus)	第二个速度(相向为负)
+second speed after	第二个碰后速度
+select	选择
+show all quantities	显示所有量
+simulation	模拟
+single step while paused	暂停时单步
+sled	雪橇
+slope	斜面
+slope angle	斜面倾角
+slope height	斜面高度
+slope length	斜面长度
+solution and check	求解与验证
+south (+Z)	南 (+Z)
+speed	速度
+speed at bottom	底端速度
+spring energy	弹性势能
+spring force	弹簧弹力
+stiffness	劲度系数
+stone	石头
+this help	本帮助
+throw	抛出
+time	时间
+to camera	到相机
+to me	朝向我
+total energy	总能量
+total momentum	总动量
+trajectory trail	运动轨迹
+up / down	上 / 下
+velocity vectors	速度矢量
+video lessons	视频课程
+▶ Video lessons	▶ 视频课程
+▶ Watch video	▶ 观看视频
+‹ all lessons	‹ 全部课程
+‹ back	‹ 上一课
+next ›	下一课 ›
+Short lessons: theory, a formula and a scene that shows it.	简短课程:理论、公式和演示场景。
+west (−X)	西 (−X)
+wheel	滚轮
+wheel — speed · release R — launch · Esc — cancel	滚轮 — 速度 · 松开 R — 发射 · Esc — 取消
+work	功
+world object	世界物体
+world objects (pillars, slopes, rocks)	世界物体(石柱、斜坡、岩石)
+world: g, friction, restitution	世界:g、摩擦、弹性
+yes	是
+μ and e are shared by the floor and all bodies. e = 1 — lossless impact.	μ 和 e 对地面和所有物体通用。e = 1 表示无损碰撞。
+μ friction	μ 摩擦
+σ limit, Pa	σ 极限,Pa
+— no contact	— 无接触
+⏪ Rewind to the whole body	⏪ 回到完整状态
+, but couldn't tell what kind of motion this is. Supported: acceleration under a force, force → acceleration, free fall, throws, braking by friction, inclined plane, collisions. Write numbers with units: 400 kg, 54 km/h, 10 s, 30°, μ = 0.2.	,但无法判断是哪种运动。支持:受力加速、力 → 加速度、自由落体、抛体、摩擦制动、斜面、碰撞。请用英语或俄语书写并带单位:400 kg, 54 km/h, 10 s, 30°, μ = 0.2。
+A body breaks when the stress σ — contact force divided by cross-section — exceeds the material's strength.	当应力 σ(接触力除以截面积)超过材料强度时,物体破裂。
+Aim at a body and press LMB or E to select it: its values on the right, force arrows on the body, graphs below.	将准星对准物体,按左键或 E 选中:右侧是数值,物体上是受力箭头,下方是图表。
+An impact force is huge, though brief. The σ bar in the body panel shows the load. The fragments' momentum equals the body's.	碰撞力虽短暂却极大。物体面板中的 σ 条显示载荷。碎片的总动量等于原物体的动量。
+Below are four graphs of the selected body: height, speed, acceleration and energy over time. The orange dot is "now". G hides or shows them.	下方是所选物体的四个图表:高度、速度、加速度和能量随时间的变化。橙色圆点表示“现在”。按 G 隐藏或显示。
+Hold LMB on a body and drag — that's the "hand", a real force with a limit. Wheel moves it nearer or farther. RMB places a cube, Delete removes the selection, Backspace removes everything.	在物体上按住左键拖动,这就是“手”:一个有上限的真实的力。滚轮调节远近,右键放置立方体,Delete 删除所选,Backspace 全部清除。
+Hold LMB on any graph and drag: the world moves through time with the mouse, showing where the body was, its speed and forces. At the left edge the graph keeps going into the past, up to a minute back.	在任意图表上按住左键拖动:世界会随鼠标在时间中移动,显示物体当时的位置、速度和受力。拖到左边缘会继续回到过去,最多一分钟。
+Hold R to aim: you see where the body will land, the wheel sets the speed, release to launch. For exact speed and direction use "Launch" in the body card. K opens the formula calculator, F3 shows every number.	按住 R 瞄准:可看到落点,滚轮调节速度,松开发射。要精确设定速度和方向,请用物体卡片中的“发射”。K 打开公式计算器,F3 显示所有数值。
+Load: contact force / cross-section, relative to the strength limit (World panel). 100 % — the body breaks.	载荷:接触力 / 截面积与强度极限之比(“世界”面板)。达到 100 % 时破裂。
+On a slope gravity splits into a part along it (mg·sin α) and a part pressing into it (mg·cos α = N).	在斜面上,重力分解为沿斜面的分力 (mg·sin α) 和压向斜面的分力 (mg·cos α = N)。
+On the "Trampoline" planet impacts are nearly elastic (e = 0.95): the ball bounces almost as high. Watch the energy graph — E drops in steps only at impacts.	在“蹦床”星球上,碰撞几乎是弹性的 (e = 0.95):球几乎弹回原来的高度。看能量图:E 只在碰撞时阶梯式下降。
+Release to really rewind time there — then run again or change something. A broken body stays selected: you can see its properties and graphs before the impact, and a button in its card makes it whole again. P pauses, "." steps once while paused, 1…5 sets time speed from 0.25× to 4×.	松开后时间真正回到那一刻,可以重新运行或做些改变。破裂的物体仍保持选中:可查看碰撞前的属性和图表,卡片上的按钮可使其复原。P 暂停,“.”单步,1…5 将时间速度设为 0.25× 到 4×。
+Sliding friction opposes motion and equals μ·N, where N is the normal force (N = mg on level ground).	滑动摩擦力与运动方向相反,大小为 μ·N,其中 N 是支持力(水平面上 N = mg)。
+Speed grows linearly and distance as the square of time: a straight line on the speed graph, a parabola on the height graph.	速度随时间线性增长,路程与时间的平方成正比:速度图是直线,高度图是抛物线。
+The AI only reads the problem. Formulas compute the answer and the simulation checks it. The key stays in settings.cfg on this computer and goes only to the chosen provider.	AI 只负责读题。答案由公式计算,并由模拟验证。密钥保存在本机的 settings.cfg 中,只发送给所选服务商。
+The answer is checked by simulation: the solution ends with formulas compared to the world. For tricky wording, connect an AI model in settings (DeepSeek, Gemini, Grok, Ollama…).	答案由模拟验证:解答末尾会将公式与世界中的结果对比。对于复杂表述或其他语言的题目,可在设置中连接 AI(DeepSeek、Gemini、Grok、Ollama…)。
+The cube slides only if tan α > μ. The ball rolls with acceleration 5/7·g·sin α regardless of friction. Compare which is faster.	只有 tan α > μ 时立方体才会下滑。球以 5/7·g·sin α 的加速度滚动,与摩擦大小无关。比比谁更快。
+The orange line is the body's trail. In the "+ Body" panel you can set height, speed and angle and see the predicted path before throwing.	橙色线是物体的轨迹。在“+ 物体”面板中可设定高度、速度和角度,抛出前就能看到预测路径。
+The slope of the speed graph is the acceleration: a straight line means constant a. The area under v(t) is the distance. At an impact a jumps in a sharp spike and v reverses — a dip to zero on |v|.	速度图的斜率就是加速度:直线表示 a 恒定。v(t) 下的面积是路程。碰撞时 a 出现尖峰,v 反向,|v| 会凹到零。
+The yellow ΣF arrow is the sum of all forces. It always points where the body accelerates. No ΣF — the velocity stays the same.	黄色箭头 ΣF 是所有力的合力,始终指向加速的方向。没有 ΣF,速度就不变。
+Type a problem in the "Problem" panel in plain words. Vectoria finds the data, converts to SI, solves it and builds the scene.	在“题目”面板中用英语或俄语输入题目。Vectoria 会提取数据、换算为国际单位、求解并搭建场景。
+When gravity is the only force, a body falls with constant acceleration g — 9.81 m/s² on Earth, the same for any mass.	只受重力时,物体以恒定加速度 g 下落:地球上为 9.81 m/s²,与质量无关。
